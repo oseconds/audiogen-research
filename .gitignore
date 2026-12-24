@@ -1,0 +1,15 @@
+# Generated or account-bound data, local scratch, credentials
+*.dat
+*.wav
+*.mp3
+*.flac
+*.aiff
+*.zip
+.env
+.env.*
+*.token
+*.key
+*.pem
+.local/
+scratch/
+__pycache__/

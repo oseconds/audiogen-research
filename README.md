@@ -1,35 +1,25 @@
-# OpenAI Sound (AudioGen) research
+# OpenAI Sound / AudioGen experiments in ChatGPT Work
 
-Independent, community-facing experiment notes by **0seconds** (@oseconds).
+Independent black-box tests by **0seconds** ([@oseconds](https://github.com/oseconds)). This project studies the ChatGPT Sound plugin called AudioGen. For the unrelated Meta AudioGen model, see [AudioCraft](https://github.com/facebookresearch/audiocraft). No affiliation with OpenAI.
 
-This repository records black-box tests of the **Sound / AudioGen audio-generation plugin in ChatGPT Work**, with a focus on sound design and reproducible signal measurements. It is not an official OpenAI repository, model specification, or SDK.
+**Start with a task**
 
-## Research questions
-
-- How strongly does generated-audio latent continuation (`.dat` reference / audio extension) preserve timbre and pitch?
-- How do seed, denoising/sampling steps, guidance (CFG), and churn affect output variation, repeatability, and continuity?
-- Can generated isolated sound effects, percussion one-shots and dry textures be useful audio-production materials?
-- What failures appear in the waveform: stereo phase cancellation, transient errors, audible dropout, noise floor, residual signals, pitch drift, and non-determinism?
+- [Prompt for isolated hits, edit in Python, check in a DAW](docs/prompt-and-dsp-workflow.md)
+- [Look up exact captions, timed sections, seeds and sampling parameters](data/2026-12-24/runs.json)
+- [Measure a WAV or replay the study](scripts/analysis/README.md) · [Agent skill](skills/audiogen-research/SKILL.md) · [Recording protocol](docs/experiment-protocol.md)
 
 ## Experiment index
 
-| Date | Study | Status |
-| --- | --- | --- |
-| 2026-12-24 | [Initial Sound capability and audio DSP tests](experiments/2026-12-24-initial-observations.md) | Preliminary session-reported results; raw files not yet committed |
-| 2026-12-24 | [Sine-tone latent extension and sampling parameter sweep](experiments/2026-12-24-sine-latent-extension.md) | Nine reported runs; independently reproducible evidence pending |
+| Date (KST) | Study and run IDs | What happened | Evidence |
+|---|---|---|---|
+| 2026-12-24 | [Percussion, stereo phase and kick extraction](experiments/2026-12-24-initial-observations.md) · P1–P3, K1–K2 | 12 requested slots yielded 9 usable hits in P1. One Pad slice lost 12 dB at its strongest bass bin in mono. | [Raw](data/2026-12-24/raw.csv) · [Edits](data/2026-12-24/edits.csv) · [Slices](data/2026-12-24/derived.csv) |
+| 2026-12-24 | [Sine tone, DAT continuation and sampling sweep](experiments/2026-12-24-sine-latent-extension.md) · T0–T8 | A 440 Hz request produced 880 Hz. All seven extensions had 95–113 ms below −60 dBFS near the join. | [Tone DSP and null test](data/2026-12-24/tones.csv) |
+| 2026-12-24 | [Breakbeat, IDM drum loop, one-shots and granular texture](experiments/2026-12-24-reference-sources.md) · D0–D3 | Strongest onset periods matched the requested bar lengths. Eight pad hits separated cleanly. | [Lag estimates](data/2026-12-24/period.csv) · [Candidate cuts](data/2026-12-24/candidates-D2.csv) |
 
-## Preliminary observations
+## Evidence and scope
 
-In one initial sine-tone test, requesting 440 Hz produced approximately 880 Hz. Extensions referring to that output stayed near 880 Hz across several sampling settings, while a no-reference control did not. Roughly 0.1 s of near-silence appeared at extension boundaries in five reported configurations. Same-seed outputs were similar but not sample-identical. These are observations from a limited test, not general claims about the service.
+The operator reanalyzed 18 original WAVs and 67 derived WAVs from one session. All 67 slices were rebuilt byte for byte from the original signals and edit list. Independent replication remains open. The records include WAV hashes and public-safe generation inputs. The WAVs and account-bound continuation files stay private. A fresh generation can test the procedure but cannot verify the original samples.
 
-The interface has been observed to return generated WAV files along with a signed latent continuation artifact. External arbitrary audio input and arbitrary latent editing have not been established. The model architecture, encoder/decoder, and sampler implementation are not known.
+Use the run IDs to join [requests](data/2026-12-24/runs.json) to [measurements](data/2026-12-24/raw.csv). A parent ID means that the original generated continuation state was supplied to `extend_audio`. The model version, internal representation and sampler implementation were unknown. Check the available interface in your session before assuming support.
 
-## Reproducibility and evidence
-
-Each experiment records the date, environment, prompt (when available), generation parameters, reference provenance, output format, measurement conditions, results, and limitations. Please distinguish original audio from processed review clips and observed facts from interpretations. See [experiment recording protocol](docs/experiment-protocol.md) and [contribution guidance](AGENTS.md).
-
-This repository currently contains **text notes and reported measurements**, not downloadable raw generation payloads. Do not treat the preliminary results as independently replicated. No signed latent artifacts, account-specific IDs/URLs, credentials, private prompts/logs or unrelated client materials are published.
-
-### Keywords
-
-OpenAI Sound, AudioGen, ChatGPT audio generation, Codex sound generation, audio latent continuation, extend audio, signed latents, DAT reference, sampling steps, seed determinism, classifier-free guidance (CFG), s_churn, audio DSP, waveform analysis, phase coherence, spectrum, sine tone, harmonic distortion, sound effects (SFX), percussion one-shots, generation reproducibility.
+[How to add a dated experiment](AGENTS.md)

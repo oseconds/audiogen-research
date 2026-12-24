@@ -1,0 +1,688 @@
+[
+  {
+    "id": "P1",
+    "method": "generate_audio",
+    "provenance": "call code",
+    "parent": null,
+    "request": {
+      "seconds": 24,
+      "caption": {
+        "description": "Solo percussion sample library audition. Twelve very different isolated electronic percussion one-shots, one strike every two seconds separated by long stretches of absolute dead silence. Extremely dry centered close-up, pristine tactile detail. Brittle wood and metallic FM resonances, granular bamboo, crumpled digital textures, pitched-down rimshots and tight synthetic skin impacts. Slightly alien but physically convincing, subtle pitch instability, delicate nonlinear saturation, microscopic digital artifacts, precision transients. Each individual sample plays just once with a short natural decay. No groove, backing track, voice, room, delay or reverb."
+      },
+      "sections": [
+        {
+          "start": 0,
+          "end": 2,
+          "description": "One brittle hardwood strike with tiny metallic FM ping, then complete silence."
+        },
+        {
+          "start": 2,
+          "end": 4,
+          "description": "One soft granular bamboo snap, then complete silence."
+        },
+        {
+          "start": 4,
+          "end": 6,
+          "description": "One deep pitched-down rimshot with crunchy edge, then complete silence."
+        },
+        {
+          "start": 6,
+          "end": 8,
+          "description": "One tight muted synthetic membrane pop, then complete silence."
+        },
+        {
+          "start": 8,
+          "end": 10,
+          "description": "One thin crumpled digital foil crunch, then complete silence."
+        },
+        {
+          "start": 10,
+          "end": 12,
+          "description": "One loud split bamboo crack with grainy tail, then complete silence."
+        },
+        {
+          "start": 12,
+          "end": 14,
+          "description": "One delicate hollow woodblock with detuned metal overtone, then complete silence."
+        },
+        {
+          "start": 14,
+          "end": 16,
+          "description": "One low elastic drumskin thwack, then complete silence."
+        },
+        {
+          "start": 16,
+          "end": 18,
+          "description": "One tiny bit-fractured twig tick, then complete silence."
+        },
+        {
+          "start": 18,
+          "end": 20,
+          "description": "One saturated descending hollow rim knock, then complete silence."
+        },
+        {
+          "start": 20,
+          "end": 22,
+          "description": "One quiet ceramic FM clink with unstable pitch, then complete silence."
+        },
+        {
+          "start": 22,
+          "end": 24,
+          "description": "One hard dry hybrid skin and splintered wood impact, then complete silence."
+        }
+      ]
+    }
+  },
+  {
+    "id": "P2",
+    "method": "generate_audio",
+    "provenance": "call code",
+    "parent": null,
+    "request": {
+      "seconds": 35,
+      "caption": {
+        "description": "An experimental IDM and abstract electronica percussion sample pack preview. Solo electronic percussion stem, a sparse loose free-time sampler audition. Each sound plays individually, once, surrounded by long gaps of dead silence. No backing music, groove, spoken words, ambience or reverb. Raw intimate dry close-up. An eccentric collection of beautifully sculpted electronic drums from acoustic resampling, physical modelling, granular synthesis, frequency modulation and vintage digital samplers. Warm organic imperfections coexist with surgically precise digital sound design. Unusual pitch envelopes, detailed nonlinear harmonics, subtle bit reduction, unpredictable filter movement and tactile three-dimensional timbres. Constantly introduce new sounds, each distinct and ready to chop. Dramatic contrasts of scale and texture."
+      },
+      "sections": [
+        {
+          "start": 0.2,
+          "end": 1.05,
+          "description": "Single isolated rubbery hollow impact with a huge downward pitch bend, then silence."
+        },
+        {
+          "start": 2.5,
+          "end": 3.35,
+          "description": "Single isolated intricate metallic FM beetle tick, then silence."
+        },
+        {
+          "start": 3.9,
+          "end": 4.75,
+          "description": "Single isolated dusty crunchy organic seedpod crack, then silence."
+        },
+        {
+          "start": 6.8,
+          "end": 7.6499999999999995,
+          "description": "Single isolated deep elastic membrane thump bending upward, then silence."
+        },
+        {
+          "start": 8.65,
+          "end": 9.5,
+          "description": "Single isolated liquid digital bubble popping through a resonant filter, then silence."
+        },
+        {
+          "start": 11.3,
+          "end": 12.15,
+          "description": "Single isolated tiny granular glass glitch shatter, then silence."
+        },
+        {
+          "start": 12.7,
+          "end": 13.549999999999999,
+          "description": "Single isolated fragmented mouth-like formant percussion chop, wordless, then silence."
+        },
+        {
+          "start": 15.8,
+          "end": 16.650000000000002,
+          "description": "Single isolated fat low warped plastic tube wallop, then silence."
+        },
+        {
+          "start": 18,
+          "end": 18.85,
+          "description": "Single isolated short bit-reduced crinkle of metal, then silence."
+        },
+        {
+          "start": 19.6,
+          "end": 20.450000000000003,
+          "description": "Single isolated high squeaking rubber snap, then silence."
+        },
+        {
+          "start": 22.4,
+          "end": 23.25,
+          "description": "Single isolated strange ringing ceramic spring hit, then silence."
+        },
+        {
+          "start": 24.1,
+          "end": 24.950000000000003,
+          "description": "Single isolated microscopic zipper of digital grains, then silence."
+        },
+        {
+          "start": 26.6,
+          "end": 27.450000000000003,
+          "description": "Single isolated dry breathy reversed lip smack cut abruptly, then silence."
+        },
+        {
+          "start": 28.2,
+          "end": 29.05,
+          "description": "Single isolated distorted low drumhead slap with unstable pitch, then silence."
+        },
+        {
+          "start": 31.2,
+          "end": 32.05,
+          "description": "Single isolated small resonant metal pin bouncing inside wood, then silence."
+        },
+        {
+          "start": 33,
+          "end": 33.85,
+          "description": "Single isolated heavy squelching hollow bass impact with a short gritty tail, then silence."
+        }
+      ]
+    }
+  },
+  {
+    "id": "P3",
+    "method": "generate_audio",
+    "provenance": "call code",
+    "parent": null,
+    "request": {
+      "seconds": 29.5,
+      "caption": {
+        "description": "An extremely sparse stripped-back experimental IDM percussion solo at 65 BPM, eight bars of 4/4. A producer manually triggering individual pads of an eccentric custom-built electronic drum machine. Very slow implied pulse with offbeats and many empty beats. Each cue is a single new isolated drum strike, quickly decaying into stark, silent negative space. No repeats, fills, hi-hat pattern, melodic instruments, sustained bass, ambience, speech, reverb or delay. Completely exposed dry centered stem ready for resampling. Constantly evolving extreme timbral variation: rubbery physical modelling impacts, granular organic transients, quirky inharmonic FM percussion, dark liquid digital textures. Intricate crisp transients and intimate low-end weight."
+      },
+      "sections": [
+        {
+          "start": 0.07,
+          "end": 0.72,
+          "description": "One isolated heavy rubber diaphragm kick, short decay to silence."
+        },
+        {
+          "start": 1.92,
+          "end": 2.57,
+          "description": "One isolated granular seed husk split, short decay to silence."
+        },
+        {
+          "start": 3.76,
+          "end": 4.41,
+          "description": "One isolated dark liquid low drum knock, short decay to silence."
+        },
+        {
+          "start": 5.15,
+          "end": 5.800000000000001,
+          "description": "One isolated small bent FM needle tick, short decay to silence."
+        },
+        {
+          "start": 7.45,
+          "end": 8.1,
+          "description": "One isolated slack hollow membrane whump, short decay to silence."
+        },
+        {
+          "start": 10.22,
+          "end": 10.870000000000001,
+          "description": "One isolated wet digital gulp, short decay to silence."
+        },
+        {
+          "start": 11.61,
+          "end": 12.26,
+          "description": "One isolated dry torn bark snare, short decay to silence."
+        },
+        {
+          "start": 13.92,
+          "end": 14.57,
+          "description": "One isolated inharmonic metal ping, short decay to silence."
+        },
+        {
+          "start": 14.84,
+          "end": 15.49,
+          "description": "One isolated deep pitch-diving rubber punch, short decay to silence."
+        },
+        {
+          "start": 17.15,
+          "end": 17.799999999999997,
+          "description": "One isolated tiny crushed granular static snap, short decay to silence."
+        },
+        {
+          "start": 19.45,
+          "end": 20.099999999999998,
+          "description": "One isolated soft bubbling filter plop, short decay to silence."
+        },
+        {
+          "start": 21.3,
+          "end": 21.95,
+          "description": "One isolated sharp glassy FM rim, short decay to silence."
+        },
+        {
+          "start": 22.22,
+          "end": 22.869999999999997,
+          "description": "One isolated distorted hollow log thud, short decay to silence."
+        },
+        {
+          "start": 24.99,
+          "end": 25.639999999999997,
+          "description": "One isolated papery brushed glitch, short decay to silence."
+        },
+        {
+          "start": 26.38,
+          "end": 27.029999999999998,
+          "description": "One isolated elastic high spring pop, short decay to silence."
+        },
+        {
+          "start": 28.22,
+          "end": 28.869999999999997,
+          "description": "One isolated dark subby water drum slap, short decay to silence."
+        }
+      ]
+    }
+  },
+  {
+    "id": "K1",
+    "method": "generate_audio",
+    "provenance": "call code",
+    "parent": null,
+    "request": {
+      "seconds": 30,
+      "caption": {
+        "description": "Studio-quality digital KICK DRUM one-shot library. Twelve radically different synthesized electronic bass drum samples. Each pad is triggered ONCE in isolation then total silence. Every sample has an immediate precise transient and a solid deep mono fundamental in the 40-75 Hz range. Entire signal strictly mono, identical left and right, phase coherent sub bass, dry direct digital output, clean silence after natural decay. No room, reverb, stereo widening, backing music, voice, hats or other drums. No drum pattern. Contrasting lengths, distortion, transient shape, pitch envelopes, texture and synthesis methods. Keep each kick self-contained, under 1.5 seconds."
+      },
+      "sections": [
+        {
+          "start": 0.12,
+          "end": 1.75,
+          "description": "Exactly one Deep clean sine sub kick with a rapid downward pitch sweep settling into a long smooth 44 Hz decay. Decay to silence."
+        },
+        {
+          "start": 2.62,
+          "end": 4.25,
+          "description": "Exactly one Tiny tight minimal techno kick, sharp click and short compact 70 Hz punch. Decay to silence."
+        },
+        {
+          "start": 5.12,
+          "end": 6.75,
+          "description": "Exactly one Elastic bouncing physical model rubber kick with a fast curved pitch drop. Decay to silence."
+        },
+        {
+          "start": 7.62,
+          "end": 9.25,
+          "description": "Exactly one Hard FM kick with a metallic woody knock that melts into pure sub. Decay to silence."
+        },
+        {
+          "start": 10.12,
+          "end": 11.75,
+          "description": "Exactly one Crunchy low-bit sampler kick with grainy jagged attack and warm round bass. Decay to silence."
+        },
+        {
+          "start": 12.62,
+          "end": 14.25,
+          "description": "Exactly one Resonant acid kick with a very fast squelchy filter snap over a solid low thud. Decay to silence."
+        },
+        {
+          "start": 15.12,
+          "end": 16.75,
+          "description": "Exactly one Aggressive hard-clipped short hardcore kick, square edged dense midrange punch. Decay to silence."
+        },
+        {
+          "start": 17.62,
+          "end": 19.25,
+          "description": "Exactly one Dark hollow electro bass drum with a papery impulse and damped resonant shell. Decay to silence."
+        },
+        {
+          "start": 20.12,
+          "end": 21.75,
+          "description": "Exactly one IDM microglitch kick, crushed digital crackle confined to the attack, clean tight low end. Decay to silence."
+        },
+        {
+          "start": 22.62,
+          "end": 24.25,
+          "description": "Exactly one Industrial mechanical piston kick, noisy steel crunch fused to heavy saturated sub. Decay to silence."
+        },
+        {
+          "start": 25.12,
+          "end": 26.75,
+          "description": "Exactly one Long distorted gabber kick with a pitched growling buzzing tail and hard punch. Decay to silence."
+        },
+        {
+          "start": 27.62,
+          "end": 29.25,
+          "description": "Exactly one Liquid digital kick with a wet laser-like descending chirp morphing into deep velvet bass. Decay to silence."
+        }
+      ]
+    }
+  },
+  {
+    "id": "K2",
+    "method": "generate_audio",
+    "provenance": "call code",
+    "parent": null,
+    "request": {
+      "seconds": 18,
+      "caption": {
+        "description": "Isolated sound effects, dry mono bass drum sample pack. Twelve individual electronic kick drum sounds. Exactly ONE instantaneous attack per sound with a smooth fast exponential decay to dead silence within 350 milliseconds. Each followed by over one second of absolute silence. Entirely different synthesis tone for each single hit. No rhythm or music. No double hits, rolls, echoes or other instruments. Very short clean punchy tight one-shots."
+      },
+      "sections": [
+        {
+          "start": 0.1,
+          "end": 0.5,
+          "description": "Single round deep pure sine kick."
+        },
+        {
+          "start": 1.6,
+          "end": 2,
+          "description": "Single hard clicking psytrance kick."
+        },
+        {
+          "start": 3.1,
+          "end": 3.5,
+          "description": "Single dusty lofi sampler kick."
+        },
+        {
+          "start": 4.6,
+          "end": 5,
+          "description": "Single punchy short distorted rave kick."
+        },
+        {
+          "start": 6.1,
+          "end": 6.5,
+          "description": "Single bouncy rubber kick."
+        },
+        {
+          "start": 7.6,
+          "end": 8,
+          "description": "Single minimal tiny microhouse kick."
+        },
+        {
+          "start": 9.1,
+          "end": 9.5,
+          "description": "Single deep crunchy industrial kick."
+        },
+        {
+          "start": 10.6,
+          "end": 11,
+          "description": "Single metallic FM bass drum."
+        },
+        {
+          "start": 12.1,
+          "end": 12.5,
+          "description": "Single soft dub sub kick."
+        },
+        {
+          "start": 13.6,
+          "end": 14,
+          "description": "Single sharp bitcrushed kick."
+        },
+        {
+          "start": 15.1,
+          "end": 15.5,
+          "description": "Single snappy plastic electro kick."
+        },
+        {
+          "start": 16.6,
+          "end": 17,
+          "description": "Single heavy saturated techno kick."
+        }
+      ]
+    }
+  },
+  {
+    "id": "T0",
+    "method": "generate_audio",
+    "provenance": "request object",
+    "parent": null,
+    "request": {
+      "seconds": 4,
+      "seed": 4401,
+      "sampling": {
+        "n_steps": 48,
+        "audio_guidance": 1.5,
+        "s_churn": 0
+      },
+      "caption": {
+        "description": "Audio lab calibration signal, pure 440 Hz continuous sine wave test tone, clean steady single frequency electronic oscillator, identical left and right channels. Constant amplitude and pitch from first sample through the very end, no interruptions, no fade, no modulation, harmonics, room sound, noise, speech or music."
+      }
+    }
+  },
+  {
+    "id": "T1",
+    "method": "extend_audio",
+    "provenance": "request object",
+    "parent": "T0",
+    "request": {
+      "seconds": 4,
+      "seed": 4401,
+      "sampling": {
+        "n_steps": 48,
+        "audio_guidance": 1.5,
+        "s_churn": 0
+      },
+      "caption": {
+        "description": "The existing signal is a steady 880 Hz sine wave calibration test tone. Continue the same clean sine seamlessly at 880 Hz, constant phase progression, pitch and amplitude, identical left and right. No modulation, harmonics, room sound, noise, speech or music."
+      }
+    }
+  },
+  {
+    "id": "T2",
+    "method": "extend_audio",
+    "provenance": "request object",
+    "parent": "T0",
+    "request": {
+      "seconds": 4,
+      "seed": 4401,
+      "sampling": {
+        "n_steps": 16,
+        "audio_guidance": 1.5,
+        "s_churn": 0
+      },
+      "caption": {
+        "description": "The existing signal is a steady 880 Hz sine wave calibration test tone. Continue the same clean sine seamlessly at 880 Hz, constant phase progression, pitch and amplitude, identical left and right. No modulation, harmonics, room sound, noise, speech or music."
+      }
+    }
+  },
+  {
+    "id": "T3",
+    "method": "extend_audio",
+    "provenance": "request object",
+    "parent": "T0",
+    "request": {
+      "seconds": 4,
+      "seed": 4401,
+      "sampling": {
+        "n_steps": 96,
+        "audio_guidance": 1.5,
+        "s_churn": 0
+      },
+      "caption": {
+        "description": "The existing signal is a steady 880 Hz sine wave calibration test tone. Continue the same clean sine seamlessly at 880 Hz, constant phase progression, pitch and amplitude, identical left and right. No modulation, harmonics, room sound, noise, speech or music."
+      }
+    }
+  },
+  {
+    "id": "T4",
+    "method": "extend_audio",
+    "provenance": "request object",
+    "parent": "T0",
+    "request": {
+      "seconds": 4,
+      "seed": 4401,
+      "sampling": {
+        "n_steps": 48,
+        "audio_guidance": 3,
+        "s_churn": 0
+      },
+      "caption": {
+        "description": "The existing signal is a steady 880 Hz sine wave calibration test tone. Continue the same clean sine seamlessly at 880 Hz, constant phase progression, pitch and amplitude, identical left and right. No modulation, harmonics, room sound, noise, speech or music."
+      }
+    }
+  },
+  {
+    "id": "T5",
+    "method": "extend_audio",
+    "provenance": "request object",
+    "parent": "T0",
+    "request": {
+      "seconds": 4,
+      "seed": 4401,
+      "sampling": {
+        "n_steps": 48,
+        "audio_guidance": 1.5,
+        "s_churn": 40
+      },
+      "caption": {
+        "description": "The existing signal is a steady 880 Hz sine wave calibration test tone. Continue the same clean sine seamlessly at 880 Hz, constant phase progression, pitch and amplitude, identical left and right. No modulation, harmonics, room sound, noise, speech or music."
+      }
+    }
+  },
+  {
+    "id": "T6",
+    "method": "extend_audio",
+    "provenance": "request object",
+    "parent": "T0",
+    "request": {
+      "seconds": 4,
+      "seed": 4401,
+      "sampling": {
+        "n_steps": 48,
+        "audio_guidance": 1.5,
+        "s_churn": 0
+      },
+      "caption": {
+        "description": "The existing signal is a steady 880 Hz sine wave calibration test tone. Immediately change the frequency down one octave to 440 Hz and hold 440 Hz throughout, constant phase progression, pitch and amplitude, identical left and right. No modulation, harmonics, room sound, noise, speech or music."
+      }
+    }
+  },
+  {
+    "id": "T7",
+    "method": "extend_audio",
+    "provenance": "request object",
+    "parent": "T0",
+    "request": {
+      "seconds": 4,
+      "seed": 4401,
+      "sampling": {
+        "n_steps": 48,
+        "audio_guidance": 1.5,
+        "s_churn": 0
+      },
+      "caption": {
+        "description": "The existing signal is a steady 880 Hz sine wave calibration test tone. Continue the same clean sine seamlessly at 880 Hz, constant phase progression, pitch and amplitude, identical left and right. No modulation, harmonics, room sound, noise, speech or music."
+      }
+    }
+  },
+  {
+    "id": "T8",
+    "method": "generate_audio",
+    "provenance": "request object",
+    "parent": null,
+    "request": {
+      "seconds": 4,
+      "seed": 4401,
+      "sampling": {
+        "n_steps": 48,
+        "audio_guidance": 1.5,
+        "s_churn": 0
+      },
+      "caption": {
+        "description": "The existing signal is a steady 880 Hz sine wave calibration test tone. Immediately change the frequency down one octave to 440 Hz and hold 440 Hz throughout, constant phase progression, pitch and amplitude, identical left and right. No modulation, harmonics, room sound, noise, speech or music."
+      }
+    }
+  },
+  {
+    "id": "D0",
+    "method": "generate_audio",
+    "provenance": "request object",
+    "parent": null,
+    "request": {
+      "seconds": 12,
+      "caption": {
+        "description": "Original instrumental drum break at 160 BPM in 4/4, eight bars. One close-miked acoustic drummer alone playing a funky syncopated jungle break, sharp snappy snare with delicate ghost notes, punchy tight centered kick, thin crisp closed hats, restless shuffled sixteenths. Dry unprocessed vintage sampler source, clean transients. Start immediately on the downbeat, maintain the same rolling groove right to the cut, no ending, fills only subtle. Absolutely drums only, no bassline, music bed or voice."
+      },
+      "seed": 12040,
+      "sampling": {
+        "n_steps": 48,
+        "audio_guidance": 1.5,
+        "s_churn": 0
+      }
+    }
+  },
+  {
+    "id": "D1",
+    "method": "generate_audio",
+    "provenance": "request object",
+    "parent": null,
+    "request": {
+      "seconds": 9.6,
+      "caption": {
+        "description": "Isolated minimal IDM drum machine loop, 100 BPM 4/4 four bars, steady tempo. A deep short mono sine kick, woody synthetic rim backbeat, dusty little metallic closed hats and syncopated elastic membrane taps. Sparse bouncy half-time feel with large pockets of silence, same kit throughout, clean dry individual hits. Start on a kick and keep looping through the cut. No reverb, bass line, chords, melody, vocals, intro or outro."
+      },
+      "seed": 12041,
+      "sampling": {
+        "n_steps": 48,
+        "audio_guidance": 1.5,
+        "s_churn": 0
+      }
+    }
+  },
+  {
+    "id": "D2",
+    "method": "generate_audio",
+    "provenance": "request object",
+    "parent": null,
+    "request": {
+      "seconds": 12,
+      "caption": {
+        "description": "Dry sample library audition of eight separate electroacoustic percussion one-shots, single close mono hits with hard silence in between. One distinct tactile attack per sample, very short natural decay. Hybrid of hollow wood, brittle FM metal and rubber drum skin. No beat, music, ambience or voice."
+      },
+      "seed": 12042,
+      "sampling": {
+        "n_steps": 48,
+        "audio_guidance": 1.5,
+        "s_churn": 0
+      },
+      "sections": [
+        {
+          "start": 0.15,
+          "end": 0.85,
+          "description": "One deep rubber knock then silence."
+        },
+        {
+          "start": 1.65,
+          "end": 2.35,
+          "description": "One crisp split bamboo tick then silence."
+        },
+        {
+          "start": 3.15,
+          "end": 3.85,
+          "description": "One dry skin slap then silence."
+        },
+        {
+          "start": 4.65,
+          "end": 5.35,
+          "description": "One metallic FM rim then silence."
+        },
+        {
+          "start": 6.15,
+          "end": 6.85,
+          "description": "One low hollow tube pop then silence."
+        },
+        {
+          "start": 7.65,
+          "end": 8.35,
+          "description": "One short granular crack then silence."
+        },
+        {
+          "start": 9.15,
+          "end": 9.85,
+          "description": "One elastic pitched-down membrane then silence."
+        },
+        {
+          "start": 10.65,
+          "end": 11.35,
+          "description": "One hard wooden rimshot then silence."
+        }
+      ]
+    }
+  },
+  {
+    "id": "D3",
+    "method": "generate_audio",
+    "provenance": "request object",
+    "parent": null,
+    "request": {
+      "seconds": 12,
+      "caption": {
+        "description": "Isolated continuous close contact microphone sound effect for granular sampling. One long textured friction sound. Rough rosin rubbing a taut bronze spring, progressively changing from fine dry sandpaper grains to irregular crunchy stick-slip creaks, glassy metallic partials and dense fizzy shimmering fibers. Detailed grain at every scale. Continuous nonperiodic movement at steady level through the very end. Dry, no room or effects, no rhythmic beat, no music, no speech."
+      },
+      "seed": 12043,
+      "sampling": {
+        "n_steps": 48,
+        "audio_guidance": 1.5,
+        "s_churn": 0
+      }
+    }
+  }
+]

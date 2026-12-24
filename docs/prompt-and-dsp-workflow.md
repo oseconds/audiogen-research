@@ -5,10 +5,20 @@
 | Goal | Prompt for | Inspect or edit locally | When another take helps |
 |---|---|---|---|
 | One-shot kit | Individual physical actions, close perspective, silence and decay per slot | Count separated events, audition attacks and cut before the transient | A slot is empty or two sources overlap inseparably |
-| Kick | Attack material, body, tail character, no room | Check the bass bin in mono, select one hit, set the release, then gain-match | The required body is missing or folding loses the fundamental |
+| Kick, bass or low pad | Centered low end, attack material, tail character | [Check the 20–120 Hz fold-down](#mono-check-for-kicks-bass-and-low-pads) before setting gain | Neither channel retains a usable attack and body |
 | Break or IDM loop | Tempo, meter, bars, instrumentation, cut through the groove | Compare onset period with bar length. Audition two copies at the seam. Adjust start and length on a copy | The groove or instrumentation is wrong |
 | Granular source | Contact material, motion, changes in density | Save the unprocessed source, gain-match a listening copy and mark regions with different grain sizes | The source has little spectral or temporal contrast |
 | Tone continuation | Existing sound plus one requested change | Measure pitch, harmonic power, first 200 ms and stereo separately | A new seed or parent tests a defined hypothesis |
+
+## Mono check for kicks, bass and low pads
+
+**If the sound carries the low end and `low_mono_db <= -4.0`, reject the averaged downmix and try a single channel first.** This is a proposed production cutoff for centered bass. Under our [metering convention](../scripts/analysis/README.md#definitions), identical channels give 0 dB and uncorrelated channels average about −3 dB. The extra decibel flags stronger cancellation. A narrow notch at the fundamental can still matter above the cutoff.
+
+Run `python3 scripts/analysis/measure.py summary take.wav` on each stereo hit before normalization. Read `low_mono_db` for the whole 20–120 Hz band. In [P3-22](../experiments/2026-12-24-initial-observations.md), the band lost **6.24 dB**. The **12.02 dB** loss applied only to the 64.05 Hz bin (`bin_mono_db`). Check the role of the sound first. P3-17 lost 9.51 dB in the band, but only 5.74% of its energy was there. That could be fine for an attack layer.
+
+1. Audition L alone, R alone and `(L+R)/2` at matched listening levels. Compare the attack, bass sustain and tail in the mix. Choose the cleanest complete hit. Raising the gain of a hollow sum also raises everything outside the notch.
+2. For centered playback, save the chosen side as mono. If a stereo file is required, copy that same side to both channels at unity gain. With a stereo NumPy array shaped `(frames, 2)`, use `mono = x[:, 0].copy()` for L or `x[:, 1].copy()` for R, then `dual = np.column_stack((mono, mono))`.
+3. Check headroom and listen again in mono. Identical copies give 0 dB fold-down change by construction, even if the chosen side sounds poor. If both sides are damaged, extract another hit or request a new take. Keep the stereo original for layers that need width and log the selected side.
 
 ## Find a usable starting prompt
 

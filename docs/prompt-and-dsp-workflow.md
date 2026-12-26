@@ -50,3 +50,7 @@ On D2 it found eight candidates. On P3 even a reviewed cut retained a second eve
 Use an original account-authorized continuation when the question concerns the next sound. Pair the private state with the exact parent WAV. Set the new duration and describe both the source and the desired change. Log the parent ID locally. A normalized, trimmed or re-sequenced review WAV does not update the original state. Check whether a returned WAV contains only the extension before appending.
 
 Use the same parent for sibling comparisons. For a chain, update the parent at every step. Keep the raw join intact for DSP. Make a separate crossfaded copy for listening if appropriate. A phase match cannot rule out an amplitude dip, as [T1–T7](../experiments/2026-12-24-sine-latent-extension.md) show.
+
+## Turn one source into several instruments
+
+Try an attack-only layer, the remaining body and a short repeating texture before asking for more sources. In the [Hwimori sampler test](../experiments/2026-12-26-sample-as-instrument.md), one hit needed more than 32 ms to include its peak. For pitched loops choose frames near sample rate divided by target Hz, then move the start while keeping the length fixed. Check the first partial against the strongest bin before assigning bass duty. Keep the original take for continuation and save edited copies for the sampler.

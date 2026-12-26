@@ -12,6 +12,7 @@ Independent black-box tests by **0seconds** ([@oseconds](https://github.com/osec
 
 | Date (KST) | Study and run IDs | What happened | Evidence |
 |---|---|---|---|
+| 2026-12-26 | [Sampler design from Hwimori: attack slices and tuned microloops](experiments/2026-12-26-sample-as-instrument.md) · D2, D3 | A 26 ms window caught 7 of 8 peaks. The same loop period emphasized different partials at different starts. | [24 cuts](data/2026-12-26/splits.csv) · [6 loops](data/2026-12-26/loops.csv) |
 | 2026-12-24 | [Percussion, stereo phase and kick extraction](experiments/2026-12-24-initial-observations.md) · P1–P3, K1–K2 | 12 requested slots yielded 9 usable hits in P1. One Pad slice lost 12 dB at its strongest bass bin in mono. | [Raw](data/2026-12-24/raw.csv) · [Edits](data/2026-12-24/edits.csv) · [Slices](data/2026-12-24/derived.csv) |
 | 2026-12-24 | [Sine tone, DAT continuation and sampling sweep](experiments/2026-12-24-sine-latent-extension.md) · T0–T8 | A 440 Hz request produced 880 Hz. All seven extensions had 95–113 ms below −60 dBFS near the join. | [Tone DSP and null test](data/2026-12-24/tones.csv) |
 | 2026-12-24 | [Breakbeat, IDM drum loop, one-shots and granular texture](experiments/2026-12-24-reference-sources.md) · D0–D3 | Strongest onset periods matched the requested bar lengths. Eight pad hits separated cleanly. | [Lag estimates](data/2026-12-24/period.csv) · [Candidate cuts](data/2026-12-24/candidates-D2.csv) |

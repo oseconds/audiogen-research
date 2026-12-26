@@ -1,0 +1,4 @@
+status,scene,role,protect,control,candidate,check,decision,reason,source_kind,edit_seconds,generation_calls,retained
+proposed,100 BPM reply,attack,low answer,programmed edge,D2-08,level-matched mute in phrase,,,prior generated slice,,,
+proposed,160 BPM break,groove,ghost timing,D0 unchanged,D0 selective reinforcement,listen across two passes,,,prior generated loop,,,
+proposed,sensor gesture,excitation,response time,noise burst,D3 friction,rapid retriggers,,,prior generated texture,,,

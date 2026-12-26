@@ -6,6 +6,8 @@ Start with **a dry eight-pad instrument and a 16-bar arrangement at 100 BPM**. T
 
 ## 1. Get a groove playing first
 
+Start with the [sample selection guide](sample-selection.md). Decide which part needs a sample. Keep a simple programmed voice and a muted-layer version as controls. Use the [selection sheet](sample-audition.csv) to record decisions.
+
 Reuse the existing [slice catalogue](../data/2026-12-24/derived.csv) and [source map](../data/2026-12-24/edits.csv). These IDs identify private WAVs. Someone starting fresh can substitute their own dry hits or use the [original prompts](../data/2026-12-24/runs.json). The Korean labels below are creative roles for this arrangement. They do not prescribe a traditional transcription.
 
 | MIDI | Musical job | Audition first | Decision in context |

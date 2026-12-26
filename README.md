@@ -4,6 +4,7 @@ Independent black-box tests by **0seconds** ([@oseconds](https://github.com/osec
 
 **Start with a task**
 
+- [Sample selection: producer interviews, layer roles and when to use synthesis, recording or AudioGen](docs/sample-selection.md)
 - [Production roadmap: eight-pad kit, 16-bar study, break edit and picture cue](docs/production-roadmap.md)
 - [Prompt for isolated hits, edit in Python, check in a DAW](docs/prompt-and-dsp-workflow.md)
 - [Look up exact captions, timed sections, seeds and sampling parameters](data/2026-12-24/runs.json)

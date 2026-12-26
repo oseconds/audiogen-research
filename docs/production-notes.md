@@ -10,6 +10,7 @@ Use these notes during a session. Pick the symptom, make one change, compare it 
 | A low hit starts to feel late | [Keep the contact at its original speed](#keep-the-contact-at-its-original-speed) | [Pitch and attack timing](../experiments/2026-12-26-generation-handoff.md) |
 | Repeated hits wash out the accents | [Give one hit the long room](#give-one-hit-the-long-room) | [Dense retriggers](../experiments/2026-12-26-space-and-timbre.md) |
 | A synth follows the rhythm but loses its tone | [Mute one control at a time](#mute-one-control-at-a-time) | [Motion transfer](../experiments/2026-12-26-motion-transfer.md) |
+| The room looks narrow but sounds hollow | [Bypass the delay before the room](monitoring.md#try-the-short-room-technique-in-a-session) | [Identical mono outputs](../experiments/2026-12-26-monitoring.md) |
 | The sub disappears in mono | [Compare channels before EQ](#compare-channels-before-eq) | [P3 mono checks](prompt-and-dsp-workflow.md#mono-check-for-kicks-bass-and-low-pads) |
 
 For a review that other agents can check, use [the listening and measurement guide](listening-and-measurement.md).

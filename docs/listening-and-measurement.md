@@ -10,6 +10,8 @@ Direct model listening means the reviewer received audio content in the current 
 
 A producer listening on monitors and an agent reviewing an audio input are separate reviewers. An agent can suggest a preference and describe what stood out. Only the producer can report what they heard in their room and whether it fits their intent. A direct review is necessary for a claim about a listening impression. Perceptual estimates can help choose where to listen.
 
+For a session checklist, see [human monitoring, model audio input and stereo meter traps](monitoring.md). The [hidden-order checks](../experiments/2026-12-26-monitoring.md) include missed 16 kHz bursts and an unresolved left/right test.
+
 ## Decide by question
 
 | Production question | First pass | Follow-up and limit |

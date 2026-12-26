@@ -9,6 +9,8 @@ Read the [repository index](../../README.md), [protocol](../../docs/experiment-p
 
 Choose [listening, signal analysis or both](../../docs/listening-and-measurement.md) by the claim. Log which audio the reviewer actually received, channel conversion, time coverage and any gaps. Keep proxy impressions, original-file measurements and inferred causes distinct.
 
+For [monitoring](../../docs/monitoring.md), hide expected outcomes before auditioning when possible. Distinguish model input checks from human playback. If localization is uncertain, audition separate channels and leave perceived position open. Verify a claimed mono repair against the original Mid at fixed gain.
+
 For production work, start with [edit, layer, replace or resample](../../docs/hybrid-production.md) and the [playable kit roadmap](../../docs/production-roadmap.md). Identify the detail worth keeping and the controls needed for later revisions. Compare a small edit with a replacement in the phrase. Add a layer for a named missing function. Leave room effects adjustable when they serve placement. Print them when the effect itself becomes playable material. Tie new generation to a missing gesture or an explicit exploration brief.
 
 For a mix decision, consult [production notes](../../docs/production-notes.md). Check the fader, timing and competing layers before adding processing. For corrective EQ, try cutting the competing source first. Compare the sum at matched level, then measure the peak after any makeup gain.

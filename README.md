@@ -4,6 +4,7 @@ Independent black-box tests by **0seconds** ([@oseconds](https://github.com/osec
 
 **Start with a task**
 
+- [Human monitoring, model audio input and stereo meter traps](docs/monitoring.md) · [Hidden-order tests and a 30-second example](experiments/2026-12-26-monitoring.md)
 - [When to listen, measure or do both](docs/listening-and-measurement.md) · [Review history and two failure cases](experiments/2026-12-26-listening-and-measurement.md)
 - [Production notes: subtractive EQ, layer removal, depth, modulation and mono checks](docs/production-notes.md) · [EQ placement experiment](experiments/2026-12-26-eq-placement.md)
 - [Turn Foley into modulation for a bass synth and a metal resonator](docs/motion-transfer.md) · Runnable Python example with built-in test audio or one WAV
@@ -20,6 +21,7 @@ Independent black-box tests by **0seconds** ([@oseconds](https://github.com/osec
 
 | Date (KST) | Study and run IDs | What happened | Evidence |
 |---|---|---|---|
+| 2026-12-26 | [Model audio input, stereo width and the 18 ms delay](experiments/2026-12-26-monitoring.md) · Probes and R2 | Separate channels resolved eight pan events. Narrowing raised correlation to 0.883 with an identical mono fold. | [Responses](data/2026-12-26-monitoring/probes.csv) · [Depth](data/2026-12-26-monitoring/depth.csv) |
 | 2026-12-26 | [What a mono audition and a single FFT miss](experiments/2026-12-26-listening-and-measurement.md) · H1 and S1 | Reversal preserved global magnitude. Removing all side energy left the mono signal unchanged. | [H1](data/2026-12-26-review/H1.csv) · [S1](data/2026-12-26-review/S1.csv) |
 | 2026-12-26 | [Hwimori crossover and limiter telemetry](experiments/2026-12-26-hwimori-crossover.md) · Offline model | The v9.2 low boosts deepened an existing notch near a 165 Hz split. Historical output counters do not establish limiter gain reduction. | [Response](data/2026-12-26-eq-phase/hwimori.csv) · [Code](scripts/analysis/hwimori_split.py) |
 | 2026-12-26 | [Boost vs cut phase and parallel cancellation](experiments/2026-12-26-eq-phase.md) · Offline DSP | A reciprocal bell mirrored phase. The MidEQ model spread boost rotation over more bins. Delay placement reversed the cancellation ranking. | [Phase](data/2026-12-26-eq-phase/phase.csv) · [Parallel](data/2026-12-26-eq-phase/parallel.csv) |

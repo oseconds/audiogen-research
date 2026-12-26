@@ -13,6 +13,8 @@ This repository is an experiment index, not a claim that an interface or model i
 7. A/B or baseline/control comparison, measured results, subjective listening notes and limitations. Distinguish what was directly listened to from plots/DSP inspection.
 8. Reproducibility: identify the exact raw materials needed, tests that were rerun, and which are unavailable or private.
 
+Use the [listening and measurement template](listening-and-measurement.md#report-template) for review evidence. Preserve source and audition timecodes separately. Plot-only, transcript-only and prior-session evidence should be labeled as such.
+
 ## Suggested layout
 
 ```

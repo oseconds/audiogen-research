@@ -9,6 +9,8 @@ This public repository documents independent black-box experiments with OpenAI S
 - The maintainer may approve public release of sanitized samples, metrics, and analysis scripts separately. Avoid committing audio binaries by default.
 - Update the README experiment index when adding a new report. Use descriptive English titles and stable terms (AudioGen, Sound, latent extension, audio DSP, sampling, phase coherence, reproducibility), not keyword spam.
 
+Follow the [audio review guide](docs/listening-and-measurement.md). Label direct impressions, measurements and inferences separately. Record received intervals, review format, channel path and gain. Only claim stereo or full coverage when supported. Mark unavailable audio explicitly.
+
 For Foley analysis, gesture extraction, MIDI CC, phase modulation or resonator synthesis, start with the [single-file tutorial](docs/motion-transfer.md). Distinguish the generated test fixture from the original private R2 recording.
 
 If a session yields a reusable production technique, add it to [production notes](docs/production-notes.md). Include the symptom, what to preserve, a listening test, when to reverse the move and a link to evidence. Keep project preferences separate from measurements.

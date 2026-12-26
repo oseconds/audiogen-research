@@ -12,6 +12,8 @@ Use these notes during a session. Pick the symptom, make one change, compare it 
 | A synth follows the rhythm but loses its tone | [Mute one control at a time](#mute-one-control-at-a-time) | [Motion transfer](../experiments/2026-12-26-motion-transfer.md) |
 | The sub disappears in mono | [Compare channels before EQ](#compare-channels-before-eq) | [P3 mono checks](prompt-and-dsp-workflow.md#mono-check-for-kicks-bass-and-low-pads) |
 
+For a review that other agents can check, use [the listening and measurement guide](listening-and-measurement.md).
+
 ## Cut the competing part first
 
 **Default for balance fixes.** When an accent disappears, leave the accent alone for one pass. Mute the suspected neighbor. If the accent returns, find the smallest change on that neighbor that keeps the accent audible. This preserves the chosen foreground sound and makes each EQ decision answer a specific mix problem.

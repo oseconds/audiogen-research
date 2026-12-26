@@ -1,0 +1,4 @@
+variant,frames,mid_rms_dbfs,mid_peak_sample,max_mid_difference,max_fft_magnitude_error_relative,side_energy_pct,mono_delta_db
+original,192000,-57.358782,9000,0.0,0.0,93.718812,-12.019582
+time_reversed,192000,-57.358782,182999,0.01927185,2.943e-16,93.718812,-12.019582
+mid_copied_to_both,192000,-57.358782,9000,0.0,0.0,0.0,0.0

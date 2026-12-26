@@ -39,6 +39,8 @@ Solo the affected branch, then restore the dry copy, parallel bus or related mic
 
 Our [phase test](../experiments/2026-12-26-eq-phase.md) found two different behaviors at fixed settings. The reciprocal bell mirrored the phase angles. The SC MidEQ model spread the boost over more frequencies. A delay on one branch could make either sign cancel more. Check the actual routing before treating subtractive EQ as a phase remedy.
 
+**For a split bus, bypass both branches’ processing first.** Check the recombined signal against the unsplit input. The [Hwimori v9.2 reconstruction](../experiments/2026-12-26-hwimori-crossover.md) showed a notch before any low boost was added. The boost deepened it. Monitor limiter gain reduction separately from the number of samples close to its ceiling.
+
 ## Remove a layer for one pass
 
 If more detail makes the pulse hard to follow, record the loop once with every layer and once without the constant subdivision. Match playback level. Listen through the next transition. If the main accents become easier to follow but the transition loses momentum, bring the subdivision back only at the transition. Hwimori's [v11 layer study](https://github.com/oseconds/hwimori-strudel/blob/d2d2d039699740f1a399f0c0850dc46355e01051/JOURNAL.md#L153) is a project example. The retrieval of one accent is our suggested edit.

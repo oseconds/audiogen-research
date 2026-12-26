@@ -2,6 +2,19 @@
 
 Independent black-box experiments and practical audio production research by **0seconds** ([@oseconds](https://github.com/oseconds)). The lab studies AI audio generation, model listening and perception, and hybrid production workflows using measurement and DSP. Initial studies focus on OpenAI Sound (AudioGen in ChatGPT Work) and GPT-6.3 Astra audio input. For the unrelated Meta AudioGen model, see [AudioCraft](https://github.com/facebookresearch/audiocraft). No affiliation with OpenAI.
 
+## Installable agent skills
+
+Choose the workflow by the task, not by the model name:
+
+| Skill | Use it for |
+| --- | --- |
+| [audio-model-evaluation](skills/audio-model-evaluation/SKILL.md) | Controlled generation comparisons, input-route tests, blind model listening and DSP evidence |
+| [audio-production-workflow](skills/audio-production-workflow/SKILL.md) | Sound selection and design, sample edits, synthesis, DAW arrangements and mix decisions |
+
+Each new directory is a standalone [Agent Skill](https://agentskills.io/specification) with its own `SKILL.md`, references and MIT license. Copy the **entire selected directory** from this checkout into an agent's supported skills directory (for Codex, for example, `~/.agents/skills/`). Use the agent's documented installer if preferred; select the folder, not only `SKILL.md`. Reload the agent's skills list or start a new session. No repository checkout or network access is required to follow the installed guidance itself. Optional experiments and scripts remain in this repository; audio capabilities depend on the current environment.
+
+The original [audiogen-research](skills/audiogen-research/SKILL.md) is retained for existing repo-based workflows. It still expects the full checkout; choose one of the two new skills for standalone installation.
+
 **Start with a task**
 
 - [Compare audio input across models](docs/listening-benchmark.md) · [GPT-6.3 Astra in Work](experiments/2026-12-26-astra.md)
@@ -16,7 +29,7 @@ Independent black-box experiments and practical audio production research by **0
 - [Production roadmap: eight-pad kit, 16-bar study, break edit and picture cue](docs/production-roadmap.md)
 - [Prompt for isolated hits, edit in Python, check in a DAW](docs/prompt-and-dsp-workflow.md)
 - [Look up exact captions, timed sections, seeds and sampling parameters](data/2026-12-24/runs.json)
-- [Measure a WAV or replay the study](scripts/analysis/README.md) · [Agent skill](skills/audiogen-research/SKILL.md) · [Recording protocol](docs/experiment-protocol.md)
+- [Measure a WAV or replay the study](scripts/analysis/README.md) · [Legacy repo skill](skills/audiogen-research/SKILL.md) · [Recording protocol](docs/experiment-protocol.md)
 
 ## Experiment index
 
@@ -44,3 +57,7 @@ The initial 2026-12-24 study reanalyzed 18 original WAVs and 67 derived WAVs fro
 Use the run IDs to join [requests](data/2026-12-24/runs.json) to [measurements](data/2026-12-24/raw.csv). A parent ID means that the original generated continuation state was supplied to `extend_audio`. The model version, internal representation and sampler implementation were unknown. Check the available interface in your session before assuming support.
 
 [How to add a dated experiment](AGENTS.md)
+
+## License
+
+Original code and installable skills: MIT. Original research documentation and rights-cleared data: CC BY 4.0. Third-party and private materials are excluded. See the [licensing scope](LICENSE.md) and [license texts](LICENSES/).

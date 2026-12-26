@@ -6,19 +6,19 @@
 
 [Generation and handoff tests](#what-to-generate-and-what-to-finish-elsewhere) · [Decisions at a glance](#decisions-at-a-glance) · [Tool choice](#where-to-do-the-work) · [Live setup](#audition-in-ableton-live) · [Space](#three-ways-to-treat-space) · [Worked decisions](#worked-decisions) · [Reading notes](producer-reading-notes.md)
 
-This is a proposed workflow derived from interviews, community discussions and our previous WAV studies. It makes no claim that one tool wins every comparison. Handoffs 01 and 02 have new renders. The worked decisions are production briefs.
+This is a proposed workflow derived from interviews, community discussions and our previous WAV studies. It makes no claim that one tool wins every comparison. Handoffs 01–03 have new renders. The worked decisions are production briefs.
 
 ## What to generate and what to finish elsewhere
 
 The practical question is **how much of the gesture must be generated together for the next edit to work?** Ask for coupled details together, such as a scrape, catch and rebound. Separate controls you expect to revise independently. A useful prompt may describe a complete object even when the final sampler keeps only its first 35 ms.
 
-[Handoff 01](../experiments/2026-12-26-generation-handoff.md) tested this with a pitched impact. A full render, a sampler-style rate change with a fade and an independent synth body each served different purposes. [Handoff 02](../experiments/2026-12-26-space-and-timbre.md) found useful changes in the first 80 ms of space prompts. It also tested two returns on one identical waveform. Rows 03–06 are proposed comparisons. No Live, SC or plugin performance is implied.
+[Handoff 01](../experiments/2026-12-26-generation-handoff.md) tested this with a pitched impact. A full render, a sampler-style rate change with a fade and an independent synth body each served different purposes. [Handoff 02](../experiments/2026-12-26-space-and-timbre.md) found useful changes in the first 80 ms of space prompts. It also tested two returns on one identical waveform. [Handoff 03](../experiments/2026-12-26-motion-transfer.md) transferred the motion of metal and rubber friction to a synth without mixing in the original waveform. Rows 04–06 are proposed comparisons. No Live, SC or plugin performance is implied.
 
 | Job | Candidate stopping point for AudioGen | Finish and compare | Revision that reveals the boundary |
 |---|---|---|---|
 | **01 · Tuned impact, measured** | Material, force, contact and hollow ring | Direct vs playback rate + fade vs 12/35/85 ms into a separate pitched layer | Move 110 to 165 Hz. Check attack time and room for the next hit. |
 | **02 · Space, measured** | Close action or action in a distinctive location | Same dry take through a wet return vs a generated room vs triggering an extracted tail | Double hit density, then keep the tail only on the last accent. Compare loss of identity and unwanted overlaps. |
-| **03 · Motion, proposed** | One complete friction gesture with changing pressure | Play intact vs scrub a steady region with GrainBuf or a sampler vs automate a stock filter on noise | Map pressure to speed, then reverse direction. Check response, sticking and audible loops. |
+| **03 · Motion, measured** | Friction with catches, speed changes and gaps | Extract level, brightness and edge to drive oscillators or noise resonators | Reverse or double the speed of the controls while keeping the carrier fixed. Check how finely the catches need to be sampled. |
 | **04 · Groove, proposed** | A continuous interaction between accents, ghost notes and spill | Keep the performance vs extract timing and retrigger a kit vs program the same roles in Strudel | Move one accent and accelerate the phrase. Check which small interactions disappear. |
 | **05 · Transitions, proposed** | A distinctive burst, inhalation or mechanical release | Direct timed swell vs reversed printed return vs a stretched texture under automation | Move the picture cut by six frames. Check the sync point and whether the preceding texture still makes sense. |
 | **06 · Pitched texture, proposed** | An evolving color with a stable interior | Direct note vs loop + sampler vs use the recording as an exciter for a resonator | Play a wide interval and sustain it. Check beating, loop landmarks and transient smearing. |

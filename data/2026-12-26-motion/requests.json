@@ -1,0 +1,74 @@
+{
+  "P1": {
+    "seconds": 4,
+    "caption": {
+      "description": "Close-miked isolated Foley, one continuous hand gesture over four seconds, very dry, quiet background. A steel stylus scraping across a ridged sheet of metal. No music."
+    },
+    "seed": 4261,
+    "sampling": {
+      "n_steps": 32,
+      "audio_guidance": 3,
+      "s_churn": 0
+    }
+  },
+  "M1": {
+    "seconds": 4,
+    "caption": {
+      "description": "Close-miked isolated Foley, one continuous hand gesture over four seconds, very dry, quiet background. A steel stylus scraping across a ridged sheet of metal. Start barely touching, push harder and accelerate into a rough bright rasp, catch and stutter twice, then slow to a soft drag and lift off. No music."
+    },
+    "seed": 4261,
+    "sampling": {
+      "n_steps": 32,
+      "audio_guidance": 3,
+      "s_churn": 0
+    }
+  },
+  "R1": {
+    "seconds": 4,
+    "caption": {
+      "description": "Close-miked isolated Foley, one continuous hand gesture over four seconds, very dry, quiet background. A rubber squeegee dragged across damp glass, squeaking and sticking. Start barely touching, push harder and accelerate into a rough bright rasp, catch and stutter twice, then slow to a soft drag and lift off. No music."
+    },
+    "seed": 4261,
+    "sampling": {
+      "n_steps": 32,
+      "audio_guidance": 3,
+      "s_churn": 0
+    }
+  },
+  "P2": {
+    "seconds": 4,
+    "caption": {
+      "description": "Close-miked isolated Foley, one continuous hand gesture over four seconds, very dry, quiet background. A steel stylus scraping across a ridged sheet of metal. No music."
+    },
+    "seed": 4262,
+    "sampling": {
+      "n_steps": 32,
+      "audio_guidance": 3,
+      "s_churn": 0
+    }
+  },
+  "M2": {
+    "seconds": 4,
+    "caption": {
+      "description": "Close-miked isolated Foley, one continuous hand gesture over four seconds, very dry, quiet background. A steel stylus scraping across a ridged sheet of metal. Start barely touching, push harder and accelerate into a rough bright rasp, catch and stutter twice, then slow to a soft drag and lift off. No music."
+    },
+    "seed": 4262,
+    "sampling": {
+      "n_steps": 32,
+      "audio_guidance": 3,
+      "s_churn": 0
+    }
+  },
+  "R2": {
+    "seconds": 4,
+    "caption": {
+      "description": "Close-miked isolated Foley, one continuous hand gesture over four seconds, very dry, quiet background. A rubber squeegee dragged across damp glass, squeaking and sticking. Start barely touching, push harder and accelerate into a rough bright rasp, catch and stutter twice, then slow to a soft drag and lift off. No music."
+    },
+    "seed": 4262,
+    "sampling": {
+      "n_steps": 32,
+      "audio_guidance": 3,
+      "s_churn": 0
+    }
+  }
+}

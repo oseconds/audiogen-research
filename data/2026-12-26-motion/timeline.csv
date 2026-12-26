@@ -1,0 +1,15 @@
+start_ms,id
+0,R2-source
+4250,R2-simple
+8500,R2-level
+12750,R2-color
+17000,R2-full
+21250,R2-modal
+25500,M1-source
+29750,M1-full
+34000,cross
+38250,R2-reverse
+42500,R2-fast
+44750,R2-grid100
+49000,R2-grid20
+53250,R2-full

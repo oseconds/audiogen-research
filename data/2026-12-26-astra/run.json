@@ -1,0 +1,23 @@
+{
+  "id": "AW-01",
+  "date_kst": "2026-12-26",
+  "model_label": "GPT-6.3 Astra",
+  "label_source": "operator",
+  "surface": "ChatGPT Work",
+  "route": "tool audio item",
+  "backend_revision": null,
+  "reasoning_effort": null,
+  "reviewers": 1,
+  "human_panel": false,
+  "method_version": 1,
+  "audio_files": 276,
+  "rows": 915,
+  "mix_seed": 261226,
+  "sequence_seed": 88413,
+  "length_excluded_key_exposed": ["P09.mp3"],
+  "legacy_archive_sha256": {
+    "Astra-Audio-Probes.zip": "07e99d9aa0b7ace65f8af0c1fa72b99523742c5f4ee9d52f1198b98b8f0800b6",
+    "Astra-Timing-Probes.zip": "e486c4458c6b16b01384a4a4b4695ef45904369bfee2da59e495aaac6dad86fd",
+    "Astra-Monitoring-03.zip": "1c68b0f7669ddf9e49c18b839c74bc31a2fcde1926567ec0db19375812e439c2"
+  }
+}

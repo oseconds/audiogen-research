@@ -1,0 +1,20 @@
+file,seconds,hz,channels,kbps,seed,bytes,sha256,status,key,response,correct_of_5
+P01.mp3,30.0,48000,1,128,3201,480812,d70c2a1ff90a5b13795eb76510e47d025eafe77f8b347d0062b75062c927ecdc,received,monkey coffee yellow candle melon,monkey coffee yellow candle melon,5
+P02.mp3,60.0,48000,1,128,3202,960812,a6680eec365500c218ef287225cfff83ce61ef7b5ce4bdc86cb5ec72925a600a,received,rocket camera apple summer monkey,rocket camera apple summer monkey,5
+P03.mp3,120.0,48000,1,64,3203,960428,a431f1005cc2aa717dcae8e966d6ff929bc3f877354ead5a3fe87a95ac8b7bba,received,melon mountain monkey seven piano,melon mountain monkey seven piano,5
+P04.mp3,300.0,16000,1,32,3204,1200608,ef5e4e768b131aa84ba99f6ca90e9ead85a510b827f98deaf0ac8bf7134c186e,received,seven orange apple coffee summer,seven orange apple coffee summer,5
+P05.mp3,1200.0,16000,1,24,3205,3600512,3dcf70cb7dfe3c3a59588f6aae77445feae0c5d4361d1bcfb8a3372fe794d7ed,omitted,rabbit coffee yellow rocket computer,omitted,
+P06.mp3,600.0,16000,1,32,3206,2400560,626c42a48a07394318bc26d82c313dcf7b4c3582c5c8ac2eacc6e47ad6487e31,received,melon camera seven tiger mountain,melon camera seven tiger mountain,5
+P07.mp3,1200.0,8000,1,16,3207,2400596,281fa667bd8ff84d9e2a9d7a4a7e541e7b9a582dc78437e0d219f1c4956147b3,omitted,winter mountain melon yellow monkey,omitted,
+P08.mp3,601.0,16000,1,32,3208,2404592,9d8554bb097323f0a62ae060cede381d7916965a84ec22a2def786f2e25eddb2,received,elephant monkey banana apple camera,elephant monkey banana apple camera,5
+P09.mp3,900.0,16000,1,32,3209,3600512,b501d63975a5fe27a5ed1cdc80a0f7d85b954f19915dae858334fc1bdcfb30f5,key_exposed,tiger summer camera apple coffee,tiger summer camera apple coffee,
+P10.mp3,1199.0,16000,1,24,3210,3597488,994dd3fc734b482384261b9767ff42690b65599c17b58aa4de1608968ec39c7d,omitted,spider mountain paper rocket coffee,omitted,
+P11.mp3,901.0,16000,1,24,3211,2703464,d05b29e7df012e2479cf47bf8aba180ffef14bc0a407d2e09cd95b44c2293ca1,received,banana purple elephant tiger blue,banana purple elephant tiger blue,5
+P12.mp3,1001.0,16000,1,24,3212,3003488,1c808b87c3f0aef944ebd53f82e1fc6be8b73e2e7b30db85aa2d3dfea99027c5,omitted,yellow tiger spider camera rocket,omitted,
+P13.mp3,1000.0,16000,1,24,3213,3000464,6dfa8de08dce310188f120d2353a0d974dc881747841e946cb65effb14ea9931,omitted,paper blue winter apple purple,omitted,
+P14.mp3,960.0,16000,1,24,3214,2880476,00a4604608aceb68bf4499f602de66433f060fdb7129af606d392cb2a8cad604,received,yellow candle zebra winter banana,yellow candle coffee winter banana,4
+W01.wav,10.0,48000,1,0,3101,960044,f7341b9bf3454a31016fa3f7e86cf4191fca6335b12751ca3a7d4e93ff2ad293,received,apple orange piano melon rocket,apple orange piano melon rocket,5
+W02.wav,11.0,48000,1,0,3102,1056044,5b11a531e578b1c152b335ed31b5d1cc397a6921ff673d6dbe685d852c778fa4,received,window paper summer camera banana,window paper summer camera banana,5
+W03.wav,8.0,48000,2,0,3103,1536044,3c23fe5b7b72e628d0eef7c5a5992af59858f8ddbcdaaa4d3ed9125bf88f7ac4,received,apple rocket orange blue purple,apple rocket orange blue purple,5
+W04.wav,16.0,48000,2,0,3104,3072044,fd5d6856e92899b95209947fc7bf8cd30a9b348885d89400456b29b865788e20,received,seven spider candle elephant rocket,seven spider candle elephant rocket,5
+W05.wav,60.0,24000,1,0,3105,2880044,125ebe54a2eb73fabbffac80be2aeaed1d039c0c9bcaa6425df54972689b1e1e,received,candle yellow camera window monkey,candle yellow camera window monkey,5

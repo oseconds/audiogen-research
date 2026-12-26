@@ -4,6 +4,7 @@ Independent black-box tests by **0seconds** ([@oseconds](https://github.com/osec
 
 **Start with a task**
 
+- [Compare audio input across models](docs/listening-benchmark.md) · [GPT-6.3 Astra in Work](experiments/2026-12-26-astra.md)
 - [Human monitoring, model audio input and stereo meter traps](docs/monitoring.md) · [Hidden-order tests and a 30-second example](experiments/2026-12-26-monitoring.md)
 - [When to listen, measure or do both](docs/listening-and-measurement.md) · [Review history and two failure cases](experiments/2026-12-26-listening-and-measurement.md)
 - [Production notes: subtractive EQ, layer removal, depth, modulation and mono checks](docs/production-notes.md) · [EQ placement experiment](experiments/2026-12-26-eq-placement.md)
@@ -21,6 +22,7 @@ Independent black-box tests by **0seconds** ([@oseconds](https://github.com/osec
 
 | Date (KST) | Study and run IDs | What happened | Evidence |
 |---|---|---|---|
+| 2026-12-26 | [Astra Work listening tests](experiments/2026-12-26-astra.md) · D0, D1 and probes | A 16-minute item yielded four of five words. Filtering and MP3 did not reliably improve bass-dip detection. | [Trials](data/2026-12-26-astra/) · [Run again](docs/listening-benchmark.md) |
 | 2026-12-26 | [Model audio input, stereo width and the 18 ms delay](experiments/2026-12-26-monitoring.md) · Probes and R2 | Separate channels resolved eight pan events. Narrowing raised correlation to 0.883 with an identical mono fold. | [Responses](data/2026-12-26-monitoring/probes.csv) · [Depth](data/2026-12-26-monitoring/depth.csv) |
 | 2026-12-26 | [What a mono audition and a single FFT miss](experiments/2026-12-26-listening-and-measurement.md) · H1 and S1 | Reversal preserved global magnitude. Removing all side energy left the mono signal unchanged. | [H1](data/2026-12-26-review/H1.csv) · [S1](data/2026-12-26-review/S1.csv) |
 | 2026-12-26 | [Hwimori crossover and limiter telemetry](experiments/2026-12-26-hwimori-crossover.md) · Offline model | The v9.2 low boosts deepened an existing notch near a 165 Hz split. Historical output counters do not establish limiter gain reduction. | [Response](data/2026-12-26-eq-phase/hwimori.csv) · [Code](scripts/analysis/hwimori_split.py) |

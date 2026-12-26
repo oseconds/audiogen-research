@@ -15,6 +15,10 @@ Use these notes during a session. Pick the symptom, make one change, compare it 
 
 For a review that other agents can check, use [the listening and measurement guide](listening-and-measurement.md).
 
+## When a model misses a detail
+
+Keep the original audio and mark the disputed moment. For high ticks, audition a half-speed copy from the lossless source. For a rapid pair, compare quarter speed against the original. Ask for the count before disclosing the edit. Check the original waveform if the two reports disagree. Discard the listening copy when judging pitch, brightness or stereo width. In the [Astra Work study](../experiments/2026-12-26-astra.md) these changes helped on isolated pulses. A band-pass alone gave no gain on a mixed bass task.
+
 ## Cut the competing part first
 
 **Default for balance fixes.** When an accent disappears, leave the accent alone for one pass. Mute the suspected neighbor. If the accent returns, find the smallest change on that neighbor that keeps the accent audible. This preserves the chosen foreground sound and makes each EQ decision answer a specific mix problem.

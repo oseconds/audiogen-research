@@ -5,6 +5,7 @@ Use these notes during a session. Pick the symptom, make one change, compare it 
 | What is happening? | First move | Evidence |
 |---|---|---|
 | A sound is buried in the mix | [Cut the competing part first](#cut-the-competing-part-first) | [Two-layer EQ comparison](../experiments/2026-12-26-eq-placement.md) |
+| A boost makes a layer sound hollow | [Check the two paths](#when-a-boost-makes-a-layer-sound-hollow) | [Bell phase test](../experiments/2026-12-26-eq-phase.md) |
 | The groove gets smaller as the kit grows | [Remove a layer for one pass](#remove-a-layer-for-one-pass) | [Hwimori v11](https://github.com/oseconds/hwimori-strudel/blob/d2d2d039699740f1a399f0c0850dc46355e01051/JOURNAL.md#L153) |
 | A low hit starts to feel late | [Keep the contact at its original speed](#keep-the-contact-at-its-original-speed) | [Pitch and attack timing](../experiments/2026-12-26-generation-handoff.md) |
 | Repeated hits wash out the accents | [Give one hit the long room](#give-one-hit-the-long-room) | [Dense retriggers](../experiments/2026-12-26-space-and-timbre.md) |
@@ -31,6 +32,12 @@ The [Hwimori v9.3 journal](https://github.com/oseconds/hwimori-strudel/blob/d2d2
 The [v10 SuperCollider master](https://github.com/oseconds/hwimori-strudel/blob/d2d2d039699740f1a399f0c0850dc46355e01051/tracks/v10-blind-hwimori/sc/v10_blind_synths.scd#L396-L413) applies cuts at 280 Hz, 580 Hz, 2.6 kHz and a high shelf at 9.5 kHz on the upper branch, then recombines, applies gain and limits. The values suit that project. Inspect the crossover and limiter separately. The [later journal](https://github.com/oseconds/hwimori-strudel/blob/d2d2d039699740f1a399f0c0850dc46355e01051/JOURNAL.md#L190) records a crossover cancellation problem in another study.
 
 Further reading — [iZotope on corrective and creative EQ](https://izotope.com/community/blog/eq-tips-when-to-boost-when-to-cut) and [FabFilter on gain compensation and metering](https://www.fabfilter.com/help/pro-q/using/output).
+
+## When a boost makes a layer sound hollow
+
+Solo the affected branch, then restore the dry copy, parallel bus or related mic. If the weight disappears only together, check sample offsets, polarity, plugin delay compensation and filters on each path. Compare the same EQ after recombination at matched listening level. Keep that placement if it solves the problem and both signals need the same color. If the solo sound is already harsh, check resonance and downstream drive too.
+
+Our [phase test](../experiments/2026-12-26-eq-phase.md) found two different behaviors at fixed settings. The reciprocal bell mirrored the phase angles. The SC MidEQ model spread the boost over more frequencies. A delay on one branch could make either sign cancel more. Check the actual routing before treating subtractive EQ as a phase remedy.
 
 ## Remove a layer for one pass
 

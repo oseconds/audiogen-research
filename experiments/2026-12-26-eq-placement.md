@@ -6,6 +6,8 @@
 
 [Production decision](../docs/production-notes.md#cut-the-competing-part-first) · [Input hashes](../data/2026-12-26-eq/inputs.csv) · [All passes](../data/2026-12-26-eq/passes.csv) · [Null checks](../data/2026-12-26-eq/null.csv) · [Script](../scripts/analysis/eq_choices.py)
 
+For a comparison of phase at the same filter settings and the effect of branch delay, see [the follow-up test](2026-12-26-eq-phase.md).
+
 ## One phrase, six paths
 
 Mix R2-full and R2-modal from frame zero, each at unity. The two four-second mono WAVs share the gesture from R2. They contain synthesized audio. Both have substantial energy at 500–700 Hz. The metal voice includes a 607 Hz mode. Use a deliberately audible ±6 dB peaking EQ at 600 Hz, Q 2, and change only its placement or use a fader. The ±6 dB is a demonstration setting.

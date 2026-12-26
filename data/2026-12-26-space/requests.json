@@ -1,0 +1,158 @@
+{
+  "D1": {
+    "seconds": 4,
+    "caption": {
+      "description": "A single sharp strike of a bamboo drumstick on a hollow wooden block at 0.25 seconds. One compact woody clack with a distinct hard tip and a low hollow knock. One hit only. No music or background activity. Extremely dry close microphone in a dead booth, no reflections. Silence immediately after the natural knock."
+    },
+    "seed": 4261,
+    "sampling": {
+      "n_steps": 32,
+      "audio_guidance": 3,
+      "s_churn": 0
+    }
+  },
+  "T1": {
+    "seconds": 4,
+    "caption": {
+      "description": "A single sharp strike of a bamboo drumstick on a hollow wooden block at 0.25 seconds. One compact woody clack with a distinct hard tip and a low hollow knock. One hit only. No music or background activity. In a tiny tiled concrete stairwell. Immediate bright flutter echoes and hard early reflections fuse with the knock, then die away quickly."
+    },
+    "seed": 4261,
+    "sampling": {
+      "n_steps": 32,
+      "audio_guidance": 3,
+      "s_churn": 0
+    }
+  },
+  "H1": {
+    "seconds": 4,
+    "caption": {
+      "description": "A single sharp strike of a bamboo drumstick on a hollow wooden block at 0.25 seconds. One compact woody clack with a distinct hard tip and a low hollow knock. One hit only. No music or background activity. Inside a vast empty underground concrete water reservoir. A distinct direct strike followed by a huge, dark, diffuse stereo reverberation hanging in the air for three seconds."
+    },
+    "seed": 4261,
+    "sampling": {
+      "n_steps": 32,
+      "audio_guidance": 3,
+      "s_churn": 0
+    }
+  },
+  "F1": {
+    "seconds": 4,
+    "caption": {
+      "description": "A single sharp strike of a bamboo drumstick on a hollow wooden block at 0.25 seconds. One compact woody clack with a distinct hard tip and a low hollow knock. One hit only. No music or background activity. Through an extreme experimental gated shimmer reverb. The impact blooms into a bright glassy cloud climbing an octave, then the entire tail snaps abruptly to silence at one second."
+    },
+    "seed": 4261,
+    "sampling": {
+      "n_steps": 32,
+      "audio_guidance": 3,
+      "s_churn": 0
+    }
+  },
+  "D2": {
+    "seconds": 4,
+    "caption": {
+      "description": "A single sharp strike of a bamboo drumstick on a hollow wooden block at 0.25 seconds. One compact woody clack with a distinct hard tip and a low hollow knock. One hit only. No music or background activity. Extremely dry close microphone in a dead booth, no reflections. Silence immediately after the natural knock."
+    },
+    "seed": 4262,
+    "sampling": {
+      "n_steps": 32,
+      "audio_guidance": 3,
+      "s_churn": 0
+    }
+  },
+  "T2": {
+    "seconds": 4,
+    "caption": {
+      "description": "A single sharp strike of a bamboo drumstick on a hollow wooden block at 0.25 seconds. One compact woody clack with a distinct hard tip and a low hollow knock. One hit only. No music or background activity. In a tiny tiled concrete stairwell. Immediate bright flutter echoes and hard early reflections fuse with the knock, then die away quickly."
+    },
+    "seed": 4262,
+    "sampling": {
+      "n_steps": 32,
+      "audio_guidance": 3,
+      "s_churn": 0
+    }
+  },
+  "H2": {
+    "seconds": 4,
+    "caption": {
+      "description": "A single sharp strike of a bamboo drumstick on a hollow wooden block at 0.25 seconds. One compact woody clack with a distinct hard tip and a low hollow knock. One hit only. No music or background activity. Inside a vast empty underground concrete water reservoir. A distinct direct strike followed by a huge, dark, diffuse stereo reverberation hanging in the air for three seconds."
+    },
+    "seed": 4262,
+    "sampling": {
+      "n_steps": 32,
+      "audio_guidance": 3,
+      "s_churn": 0
+    }
+  },
+  "F2": {
+    "seconds": 4,
+    "caption": {
+      "description": "A single sharp strike of a bamboo drumstick on a hollow wooden block at 0.25 seconds. One compact woody clack with a distinct hard tip and a low hollow knock. One hit only. No music or background activity. Through an extreme experimental gated shimmer reverb. The impact blooms into a bright glassy cloud climbing an octave, then the entire tail snaps abruptly to silence at one second."
+    },
+    "seed": 4262,
+    "sampling": {
+      "n_steps": 32,
+      "audio_guidance": 3,
+      "s_churn": 0
+    }
+  },
+  "D3": {
+    "seconds": 4,
+    "caption": {
+      "description": "A single sharp strike of a bamboo drumstick on a hollow wooden block at 0.25 seconds. One compact woody clack with a distinct hard tip and a low hollow knock. One hit only. No music or background activity. Extremely dry close microphone in a dead booth, no reflections. Silence immediately after the natural knock."
+    },
+    "seed": 4263,
+    "sampling": {
+      "n_steps": 32,
+      "audio_guidance": 3,
+      "s_churn": 0
+    }
+  },
+  "T3": {
+    "seconds": 4,
+    "caption": {
+      "description": "A single sharp strike of a bamboo drumstick on a hollow wooden block at 0.25 seconds. One compact woody clack with a distinct hard tip and a low hollow knock. One hit only. No music or background activity. In a tiny tiled concrete stairwell. Immediate bright flutter echoes and hard early reflections fuse with the knock, then die away quickly."
+    },
+    "seed": 4263,
+    "sampling": {
+      "n_steps": 32,
+      "audio_guidance": 3,
+      "s_churn": 0
+    }
+  },
+  "H3": {
+    "seconds": 4,
+    "caption": {
+      "description": "A single sharp strike of a bamboo drumstick on a hollow wooden block at 0.25 seconds. One compact woody clack with a distinct hard tip and a low hollow knock. One hit only. No music or background activity. Inside a vast empty underground concrete water reservoir. A distinct direct strike followed by a huge, dark, diffuse stereo reverberation hanging in the air for three seconds."
+    },
+    "seed": 4263,
+    "sampling": {
+      "n_steps": 32,
+      "audio_guidance": 3,
+      "s_churn": 0
+    }
+  },
+  "F3": {
+    "seconds": 4,
+    "caption": {
+      "description": "A single sharp strike of a bamboo drumstick on a hollow wooden block at 0.25 seconds. One compact woody clack with a distinct hard tip and a low hollow knock. One hit only. No music or background activity. Through an extreme experimental gated shimmer reverb. The impact blooms into a bright glassy cloud climbing an octave, then the entire tail snaps abruptly to silence at one second."
+    },
+    "seed": 4263,
+    "sampling": {
+      "n_steps": 32,
+      "audio_guidance": 3,
+      "s_churn": 0
+    }
+  },
+  "D1r": {
+    "seconds": 4,
+    "caption": {
+      "description": "A single sharp strike of a bamboo drumstick on a hollow wooden block at 0.25 seconds. One compact woody clack with a distinct hard tip and a low hollow knock. One hit only. No music or background activity. Extremely dry close microphone in a dead booth, no reflections. Silence immediately after the natural knock."
+    },
+    "seed": 4261,
+    "sampling": {
+      "n_steps": 32,
+      "audio_guidance": 3,
+      "s_churn": 0
+    }
+  }
+}

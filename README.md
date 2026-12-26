@@ -4,8 +4,7 @@ Independent black-box tests by **0seconds** ([@oseconds](https://github.com/osec
 
 **Start with a task**
 
-- [How much should AudioGen generate? Six handoff tests for synthesis, sampling, space and timing](docs/hybrid-production.md#what-to-generate-and-what-to-finish-elsewhere) · [First measured comparison](experiments/2026-12-26-generation-handoff.md)
-
+- [How much should AudioGen generate? Six handoff tests for synthesis, sampling, space and timing](docs/hybrid-production.md#what-to-generate-and-what-to-finish-elsewhere) · [Pitch](experiments/2026-12-26-generation-handoff.md) · [Space](experiments/2026-12-26-space-and-timbre.md)
 - [Edit, layer, replace or resample? A hybrid workflow for Ableton Live, SuperCollider, Python and AudioGen](docs/hybrid-production.md)
 - [Producer interviews and community discussions on sample choice, drum layering and reverb](docs/producer-reading-notes.md)
 - [Sample selection: producer interviews, layer roles and when to use synthesis, recording or AudioGen](docs/sample-selection.md)
@@ -18,6 +17,7 @@ Independent black-box tests by **0seconds** ([@oseconds](https://github.com/osec
 
 | Date (KST) | Study and run IDs | What happened | Evidence |
 |---|---|---|---|
+| 2026-12-26 | [Reverb prompts, early timbre and stereo returns](experiments/2026-12-26-space-and-timbre.md) · Handoff 02, D/T/H/F, three seeds + D1 repeat | Space prompts changed the first 80 ms. A cut from the gated shimmer request became an editable octave effect. | [Requests](data/2026-12-26-space/requests.json) · [Raw](data/2026-12-26-space/raw.csv) · [Controls](data/2026-12-26-space/comparison.csv) |
 | 2026-12-26 | [Generation vs rate tuning vs a separate synth body](experiments/2026-12-26-generation-handoff.md) · Handoff 01, A1–C2 | Four of six met the level screen. On B1, rate tuning moved the peak from 13 to 48 ms. A 35 ms layer over 110 Hz peaked at 16 ms. | [Requests](data/2026-12-26-handoff/requests.json) · [Raw](data/2026-12-26-handoff/raw.csv) · [Edits](data/2026-12-26-handoff/edits.csv) |
 | 2026-12-26 | [Steps, guidance and churn on timed percussion](experiments/2026-12-26-percussion-sampling.md) · S0–S6 | No run hit all three targets. Only churn 100 hit the middle cue. | [Requests](data/2026-12-26/cue-requests.json) · [Metrics](data/2026-12-26/cue-sweep.csv) |
 | 2026-12-26 | [Sampler design from Hwimori: attack slices and tuned microloops](experiments/2026-12-26-sample-as-instrument.md) · D2, D3 | A 26 ms window caught 7 of 8 peaks. The same loop period emphasized different partials at different starts. | [24 cuts](data/2026-12-26/splits.csv) · [6 loops](data/2026-12-26/loops.csv) |

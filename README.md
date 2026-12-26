@@ -1,6 +1,6 @@
-# OpenAI Sound / AudioGen experiments in ChatGPT Work
+# Audio Model Lab: Generation, Listening & DSP
 
-Independent black-box tests by **0seconds** ([@oseconds](https://github.com/oseconds)). This project studies the ChatGPT Sound plugin called AudioGen. For the unrelated Meta AudioGen model, see [AudioCraft](https://github.com/facebookresearch/audiocraft). No affiliation with OpenAI.
+Independent black-box experiments and practical audio production research by **0seconds** ([@oseconds](https://github.com/oseconds)). The lab studies AI audio generation, model listening and perception, and hybrid production workflows using measurement and DSP. Initial studies focus on OpenAI Sound (AudioGen in ChatGPT Work) and GPT-6.3 Astra audio input. For the unrelated Meta AudioGen model, see [AudioCraft](https://github.com/facebookresearch/audiocraft). No affiliation with OpenAI.
 
 **Start with a task**
 

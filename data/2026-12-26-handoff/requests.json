@@ -1,0 +1,74 @@
+{
+  "A1": {
+    "caption": {
+      "description": "One isolated percussive one-shot at 0.2 seconds, then silence. A brittle bamboo stick striking a taut rubber membrane, a tiny splintery double contact. Dry close microphone, centered, no other sounds."
+    },
+    "seconds": 1.5,
+    "seed": 4261,
+    "sampling": {
+      "n_steps": 32,
+      "audio_guidance": 3,
+      "s_churn": 0
+    }
+  },
+  "B1": {
+    "caption": {
+      "description": "One isolated percussive one-shot at 0.2 seconds, then silence. A brittle bamboo stick striking a taut rubber membrane, a tiny splintery double contact. Dry close microphone, centered, no other sounds. A hollow, elastic, pitched drum body rings out after the contact."
+    },
+    "seconds": 1.5,
+    "seed": 4261,
+    "sampling": {
+      "n_steps": 32,
+      "audio_guidance": 3,
+      "s_churn": 0
+    }
+  },
+  "C1": {
+    "caption": {
+      "description": "One isolated percussive one-shot at 0.2 seconds, then silence. A brittle bamboo stick striking a taut rubber membrane, a tiny splintery double contact. Dry close microphone, centered, no other sounds. A hollow, elastic, pitched drum body rings out after the contact. Its steady fundamental is exactly 110 Hz (A2). The sound fades by 300 milliseconds, leaving silence."
+    },
+    "seconds": 1.5,
+    "seed": 4261,
+    "sampling": {
+      "n_steps": 32,
+      "audio_guidance": 3,
+      "s_churn": 0
+    }
+  },
+  "A2": {
+    "caption": {
+      "description": "One isolated percussive one-shot at 0.2 seconds, then silence. A brittle bamboo stick striking a taut rubber membrane, a tiny splintery double contact. Dry close microphone, centered, no other sounds."
+    },
+    "seconds": 1.5,
+    "seed": 4262,
+    "sampling": {
+      "n_steps": 32,
+      "audio_guidance": 3,
+      "s_churn": 0
+    }
+  },
+  "B2": {
+    "caption": {
+      "description": "One isolated percussive one-shot at 0.2 seconds, then silence. A brittle bamboo stick striking a taut rubber membrane, a tiny splintery double contact. Dry close microphone, centered, no other sounds. A hollow, elastic, pitched drum body rings out after the contact."
+    },
+    "seconds": 1.5,
+    "seed": 4262,
+    "sampling": {
+      "n_steps": 32,
+      "audio_guidance": 3,
+      "s_churn": 0
+    }
+  },
+  "C2": {
+    "caption": {
+      "description": "One isolated percussive one-shot at 0.2 seconds, then silence. A brittle bamboo stick striking a taut rubber membrane, a tiny splintery double contact. Dry close microphone, centered, no other sounds. A hollow, elastic, pitched drum body rings out after the contact. Its steady fundamental is exactly 110 Hz (A2). The sound fades by 300 milliseconds, leaving silence."
+    },
+    "seconds": 1.5,
+    "seed": 4262,
+    "sampling": {
+      "n_steps": 32,
+      "audio_guidance": 3,
+      "s_churn": 0
+    }
+  }
+}

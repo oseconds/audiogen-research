@@ -4,6 +4,8 @@ Field guide · 2026-12-26 · Literature review and proposed production decisions
 
 **Before browsing, finish this sentence.** “At ___ in the phrase, I need the listener to hear ___, while ___ stays clear.” If there is no missing part, try a mute first. If the brief is exploratory, save a small set of interesting gestures and defer selection until there is a musical context.
 
+Already have a promising source? [Compare edits, layers and replacements in the phrase](hybrid-production.md) or [read the producer and community examples](producer-reading-notes.md).
+
 ## What a sample buys
 
 A recorded gesture can preserve the relationship between force, contact, resonance, noise, room and timing in a single event. Reconstructing those interactions parameter by parameter can take longer than finding one good recording. A generated WAV can suggest a similar relationship. It cannot document which player, object or space caused an event.

@@ -11,6 +11,8 @@ This public repository documents independent black-box experiments with OpenAI S
 
 For Foley analysis, gesture extraction, MIDI CC, phase modulation or resonator synthesis, start with the [single-file tutorial](docs/motion-transfer.md). Distinguish the generated test fixture from the original private R2 recording.
 
+If a session yields a reusable production technique, add it to [production notes](docs/production-notes.md). Include the symptom, what to preserve, a listening test, when to reverse the move and a link to evidence. Keep project preferences separate from measurements.
+
 ## Recording new work
 
 For each new AudioGen experiment performed for this repository, use the KST session date. Add an English report in experiments/YYYY-MM-DD-topic.md and a row in the root README in the same commit. Link the run IDs to public-safe requests, results and method versions. Keep separate studies on the same day in distinct folders or use unique IDs. Preserve the historical snapshot and explain corrections.

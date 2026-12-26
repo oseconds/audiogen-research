@@ -25,6 +25,8 @@ The practical question is **how much of the gesture must be generated together f
 
 For each job, first render a usable version, then request **one change**. Compare the full generation, an ordinary edit or device, a split version and the simplest version with the generated component muted. Hold the input WAV fixed when comparing processing. Log the exact section kept, editable controls, failed outputs, listening notes, extra calls and hands-on time if measured. Preserve the most useful intermediate. A faster first draft can be slower to revise.
 
+See [production notes](production-notes.md) for listening tests, EQ placement, layer removal and conditions for undoing a change.
+
 ## Decisions at a glance
 
 Ask what the listener must hear, which neighboring sound must stay clear, and what will still need to change tomorrow.

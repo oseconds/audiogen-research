@@ -84,6 +84,8 @@ A larger Q narrows the response at a given frequency. To keep more room between 
 
 **One frame, two uses.** At 2,310 ms into R2, the measured controls rounded to L = 0.888173, C = 0.778073 and E = 0.970004. The bass gets a modulation index of 5.687. The resonator gets noise scaled by 0.871 before filtering. The earlier samples still affect the filter state. The same frame occurs at 19.310 and 23.560 seconds in the preview.
 
+To hear what happens when these two voices compete, try [the EQ placement study](../experiments/2026-12-26-eq-placement.md) with the two demo renders.
+
 ## 4. Take it into another instrument
 
 - **MIDI** — the note file contains a held MIDI note 45 and CC20–22 at 120 BPM. Explicitly route those CCs to the receiving instrument. Use the CSV for exact numerical controls. MIDI is quantized to seven bits.

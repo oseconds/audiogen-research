@@ -4,6 +4,7 @@ Independent black-box tests by **0seconds** ([@oseconds](https://github.com/osec
 
 **Start with a task**
 
+- [Production notes: subtractive EQ, layer removal, depth, modulation and mono checks](docs/production-notes.md) · [EQ placement experiment](experiments/2026-12-26-eq-placement.md)
 - [Turn Foley into modulation for a bass synth and a metal resonator](docs/motion-transfer.md) · Runnable Python example with built-in test audio or one WAV
 - [How much should AudioGen generate? Six handoff tests for synthesis, sampling, space and timing](docs/hybrid-production.md#what-to-generate-and-what-to-finish-elsewhere) · [Pitch](experiments/2026-12-26-generation-handoff.md) · [Space](experiments/2026-12-26-space-and-timbre.md) · [Motion](experiments/2026-12-26-motion-transfer.md)
 - [Edit, layer, replace or resample? A hybrid workflow for Ableton Live, SuperCollider, Python and AudioGen](docs/hybrid-production.md)
@@ -18,6 +19,7 @@ Independent black-box tests by **0seconds** ([@oseconds](https://github.com/osec
 
 | Date (KST) | Study and run IDs | What happened | Evidence |
 |---|---|---|---|
+| 2026-12-26 | [Subtractive EQ vs local and master boosts](experiments/2026-12-26-eq-placement.md) · Two R2 voices | A competing cut changed the target-band ratio by 5.30 dB. The same-size master boost changed it by 0.62 dB. | [Levels](data/2026-12-26-eq/passes.csv) · [Null tests](data/2026-12-26-eq/null.csv) |
 | 2026-12-26 | [Friction as modulation for phase synthesis and resonators](experiments/2026-12-26-motion-transfer.md) · Handoff 03, P/M/R | Five of six takes yielded controls. Brightness and edge tracking traded off. A 100 ms grid lost rapid rubber chatter. | [Requests](data/2026-12-26-motion/requests.json) · [Edits](data/2026-12-26-motion/edits.csv) · [Resolution](data/2026-12-26-motion/resolution.csv) |
 | 2026-12-26 | [Reverb prompts, early timbre and stereo returns](experiments/2026-12-26-space-and-timbre.md) · Handoff 02, D/T/H/F, three seeds + D1 repeat | Space prompts changed the first 80 ms. A cut from the gated shimmer request became an editable octave effect. | [Requests](data/2026-12-26-space/requests.json) · [Raw](data/2026-12-26-space/raw.csv) · [Controls](data/2026-12-26-space/comparison.csv) |
 | 2026-12-26 | [Generation vs rate tuning vs a separate synth body](experiments/2026-12-26-generation-handoff.md) · Handoff 01, A1–C2 | Four of six met the level screen. On B1, rate tuning moved the peak from 13 to 48 ms. A 35 ms layer over 110 Hz peaked at 16 ms. | [Requests](data/2026-12-26-handoff/requests.json) · [Raw](data/2026-12-26-handoff/raw.csv) · [Edits](data/2026-12-26-handoff/edits.csv) |

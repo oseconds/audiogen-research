@@ -9,6 +9,8 @@ Read the [repository index](../../README.md), [protocol](../../docs/experiment-p
 
 For production work, start with [edit, layer, replace or resample](../../docs/hybrid-production.md) and the [playable kit roadmap](../../docs/production-roadmap.md). Identify the detail worth keeping and the controls needed for later revisions. Compare a small edit with a replacement in the phrase. Add a layer for a named missing function. Leave room effects adjustable when they serve placement. Print them when the effect itself becomes playable material. Tie new generation to a missing gesture or an explicit exploration brief.
 
+For a mix decision, consult [production notes](../../docs/production-notes.md). Check the fader, timing and competing layers before adding processing. For corrective EQ, try cutting the competing source first. Compare the sum at matched level, then measure the peak after any makeup gain.
+
 For audio-to-control work, use the [motion transfer tutorial](../../docs/motion-transfer.md). Run its built-in fixture to verify the pipeline or pass one authorized WAV. The dated batch replay requires the original recordings.
 
 For [handoff tests](../../docs/hybrid-production.md#what-to-generate-and-what-to-finish-elsewhere), compare how much detail to request and how much of the output to keep. Use the same WAV across post-processing paths. Try one realistic revision and a control without the generated part. Separate demonstrated tools from suggested equivalents.

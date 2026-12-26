@@ -4,6 +4,7 @@ Independent black-box tests by **0seconds** ([@oseconds](https://github.com/osec
 
 **Start with a task**
 
+- [Turn Foley into modulation for a bass synth and a metal resonator](docs/motion-transfer.md) · Runnable Python example with built-in test audio or one WAV
 - [How much should AudioGen generate? Six handoff tests for synthesis, sampling, space and timing](docs/hybrid-production.md#what-to-generate-and-what-to-finish-elsewhere) · [Pitch](experiments/2026-12-26-generation-handoff.md) · [Space](experiments/2026-12-26-space-and-timbre.md) · [Motion](experiments/2026-12-26-motion-transfer.md)
 - [Edit, layer, replace or resample? A hybrid workflow for Ableton Live, SuperCollider, Python and AudioGen](docs/hybrid-production.md)
 - [Producer interviews and community discussions on sample choice, drum layering and reverb](docs/producer-reading-notes.md)

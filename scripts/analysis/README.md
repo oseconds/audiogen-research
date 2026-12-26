@@ -1,6 +1,6 @@
 # WAV analysis and editing
 
-Tested on Python 3.12.16 with NumPy 2.3.5 and SciPy 1.17.0. Run from the repository root. Keep audio outside the checkout. Commands read PCM16 mono or stereo WAV at 48 kHz. Only the editing command creates new audio. It needs a fresh output directory.
+Tested on Python 3.12.16 with NumPy 2.3.5 and SciPy 1.17.0. Run from the repository root. Keep audio outside the checkout. Commands read PCM16 mono or stereo WAV at 48 kHz. Editing and synthesis commands write new audio to a fresh output directory. See the [motion transfer tutorial](../../docs/motion-transfer.md) for a one-WAV example or a built-in test gesture.
 
 ```sh
 python3 -m pip install numpy==2.3.5 scipy==1.17.0

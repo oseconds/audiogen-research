@@ -2,6 +2,8 @@
 
 Handoff 03 · 2026-12-26 KST · OpenAI Sound in ChatGPT Work · Six fresh Foley requests, five usable gestures, 51 mono audio edits including listening copies. All synthesis and signal measurements ran in Python.
 
+**New here?** [Run the two voices from 17.00 and 21.25 seconds](../docs/motion-transfer.md) using a synthetic fixture or one recording. The tutorial walks through the analysis, control mapping and synthesis equations.
+
 **Start with the amplitude curve.** It carried much of the rubber squeak's broken rhythm into a bass sound. Add a brightness curve for changing vowel-like color. Add the third curve only when you want the catches to punch through. In our patch those accents partly masked the brightness movement.
 
 [Exact requests](../data/2026-12-26-motion/requests.json) · [Raw](../data/2026-12-26-motion/raw.csv) · [Edits](../data/2026-12-26-motion/edits.csv) · [Resolution](../data/2026-12-26-motion/resolution.csv) · [Timeline](../data/2026-12-26-motion/timeline.csv) · [Python](../scripts/analysis/motion.py) · [SuperCollider example](../examples/motion.scd)

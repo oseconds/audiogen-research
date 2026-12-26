@@ -143,6 +143,15 @@ def corr(a, b):
     return round(float(np.corrcoef(a, b)[0, 1]), 4)
 
 
+def prepare(y):
+    """Apply the common export fades and calculate a linear gain."""
+    y = y.copy()
+    y[:240] *= np.linspace(0, 1, 240)
+    y[-960:] *= np.linspace(1, 0, 960)
+    g = min(.83/abs(y).max(), .09/np.sqrt(power(y)))
+    return y, g
+
+
 def run(src, out):
     out.mkdir(parents=True)
     raw, edits, controls = [], [], {}
@@ -171,10 +180,7 @@ def run(src, out):
         return
 
     def render(name, y, ctrl=None):
-        y = y.copy()
-        y[:240] *= np.linspace(0, 1, 240)
-        y[-960:] *= np.linspace(1, 0, 960)
-        g = min(.83/abs(y).max(), .09/np.sqrt(power(y)))
+        y, g = prepare(y)
         path = out/(name+'.wav')
         write(path, y*g)
         z = read(path)

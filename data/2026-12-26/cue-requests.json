@@ -1,0 +1,226 @@
+[
+  {
+    "id": "S0",
+    "request": {
+      "seconds": 4,
+      "seed": 2601,
+      "sampling": {
+        "n_steps": 48,
+        "audio_guidance": 1.5,
+        "s_churn": 0
+      },
+      "caption": {
+        "description": "Dry mono percussion sample library. Three different isolated single strikes separated by silence. No backing track, voice, or room sound."
+      },
+      "sections": [
+        {
+          "start": 0.2,
+          "end": 1.1,
+          "description": "One deep rubber membrane kick"
+        },
+        {
+          "start": 1.5,
+          "end": 2.4000000000000004,
+          "description": "One short wooden rim click"
+        },
+        {
+          "start": 2.8000000000000003,
+          "end": 3.7,
+          "description": "One bright ringing metal pin strike"
+        }
+      ]
+    }
+  },
+  {
+    "id": "S1",
+    "request": {
+      "seconds": 4,
+      "seed": 2601,
+      "sampling": {
+        "n_steps": 1,
+        "audio_guidance": 1.5,
+        "s_churn": 0
+      },
+      "caption": {
+        "description": "Dry mono percussion sample library. Three different isolated single strikes separated by silence. No backing track, voice, or room sound."
+      },
+      "sections": [
+        {
+          "start": 0.2,
+          "end": 1.1,
+          "description": "One deep rubber membrane kick"
+        },
+        {
+          "start": 1.5,
+          "end": 2.4000000000000004,
+          "description": "One short wooden rim click"
+        },
+        {
+          "start": 2.8000000000000003,
+          "end": 3.7,
+          "description": "One bright ringing metal pin strike"
+        }
+      ]
+    }
+  },
+  {
+    "id": "S2",
+    "request": {
+      "seconds": 4,
+      "seed": 2601,
+      "sampling": {
+        "n_steps": 128,
+        "audio_guidance": 1.5,
+        "s_churn": 0
+      },
+      "caption": {
+        "description": "Dry mono percussion sample library. Three different isolated single strikes separated by silence. No backing track, voice, or room sound."
+      },
+      "sections": [
+        {
+          "start": 0.2,
+          "end": 1.1,
+          "description": "One deep rubber membrane kick"
+        },
+        {
+          "start": 1.5,
+          "end": 2.4000000000000004,
+          "description": "One short wooden rim click"
+        },
+        {
+          "start": 2.8000000000000003,
+          "end": 3.7,
+          "description": "One bright ringing metal pin strike"
+        }
+      ]
+    }
+  },
+  {
+    "id": "S3",
+    "request": {
+      "seconds": 4,
+      "seed": 2601,
+      "sampling": {
+        "n_steps": 48,
+        "audio_guidance": 0,
+        "s_churn": 0
+      },
+      "caption": {
+        "description": "Dry mono percussion sample library. Three different isolated single strikes separated by silence. No backing track, voice, or room sound."
+      },
+      "sections": [
+        {
+          "start": 0.2,
+          "end": 1.1,
+          "description": "One deep rubber membrane kick"
+        },
+        {
+          "start": 1.5,
+          "end": 2.4000000000000004,
+          "description": "One short wooden rim click"
+        },
+        {
+          "start": 2.8000000000000003,
+          "end": 3.7,
+          "description": "One bright ringing metal pin strike"
+        }
+      ]
+    }
+  },
+  {
+    "id": "S4",
+    "request": {
+      "seconds": 4,
+      "seed": 2601,
+      "sampling": {
+        "n_steps": 48,
+        "audio_guidance": 5,
+        "s_churn": 0
+      },
+      "caption": {
+        "description": "Dry mono percussion sample library. Three different isolated single strikes separated by silence. No backing track, voice, or room sound."
+      },
+      "sections": [
+        {
+          "start": 0.2,
+          "end": 1.1,
+          "description": "One deep rubber membrane kick"
+        },
+        {
+          "start": 1.5,
+          "end": 2.4000000000000004,
+          "description": "One short wooden rim click"
+        },
+        {
+          "start": 2.8000000000000003,
+          "end": 3.7,
+          "description": "One bright ringing metal pin strike"
+        }
+      ]
+    }
+  },
+  {
+    "id": "S5",
+    "request": {
+      "seconds": 4,
+      "seed": 2601,
+      "sampling": {
+        "n_steps": 48,
+        "audio_guidance": 1.5,
+        "s_churn": 100
+      },
+      "caption": {
+        "description": "Dry mono percussion sample library. Three different isolated single strikes separated by silence. No backing track, voice, or room sound."
+      },
+      "sections": [
+        {
+          "start": 0.2,
+          "end": 1.1,
+          "description": "One deep rubber membrane kick"
+        },
+        {
+          "start": 1.5,
+          "end": 2.4000000000000004,
+          "description": "One short wooden rim click"
+        },
+        {
+          "start": 2.8000000000000003,
+          "end": 3.7,
+          "description": "One bright ringing metal pin strike"
+        }
+      ]
+    }
+  },
+  {
+    "id": "S6",
+    "request": {
+      "seconds": 4,
+      "seed": 2601,
+      "sampling": {
+        "n_steps": 48,
+        "audio_guidance": 1.5,
+        "s_churn": 0
+      },
+      "caption": {
+        "description": "Dry mono percussion sample library. Three different isolated single strikes separated by silence. No backing track, voice, or room sound."
+      },
+      "sections": [
+        {
+          "start": 0.2,
+          "end": 1.1,
+          "description": "One deep rubber membrane kick"
+        },
+        {
+          "start": 1.5,
+          "end": 2.4000000000000004,
+          "description": "One short wooden rim click"
+        },
+        {
+          "start": 2.8000000000000003,
+          "end": 3.7,
+          "description": "One bright ringing metal pin strike"
+        }
+      ]
+    }
+  }
+]

@@ -12,6 +12,7 @@ Independent black-box tests by **0seconds** ([@oseconds](https://github.com/osec
 
 | Date (KST) | Study and run IDs | What happened | Evidence |
 |---|---|---|---|
+| 2026-12-26 | [Steps, guidance and churn on timed percussion](experiments/2026-12-26-percussion-sampling.md) · S0–S6 | No run hit all three targets. Only churn 100 hit the middle cue. | [Requests](data/2026-12-26/cue-requests.json) · [Metrics](data/2026-12-26/cue-sweep.csv) |
 | 2026-12-26 | [Sampler design from Hwimori: attack slices and tuned microloops](experiments/2026-12-26-sample-as-instrument.md) · D2, D3 | A 26 ms window caught 7 of 8 peaks. The same loop period emphasized different partials at different starts. | [24 cuts](data/2026-12-26/splits.csv) · [6 loops](data/2026-12-26/loops.csv) |
 | 2026-12-24 | [Percussion, stereo phase and kick extraction](experiments/2026-12-24-initial-observations.md) · P1–P3, K1–K2 | 12 requested slots yielded 9 usable hits in P1. One Pad slice lost 12 dB at its strongest bass bin in mono. | [Raw](data/2026-12-24/raw.csv) · [Edits](data/2026-12-24/edits.csv) · [Slices](data/2026-12-24/derived.csv) |
 | 2026-12-24 | [Sine tone, DAT continuation and sampling sweep](experiments/2026-12-24-sine-latent-extension.md) · T0–T8 | A 440 Hz request produced 880 Hz. All seven extensions had 95–113 ms below −60 dBFS near the join. | [Tone DSP and null test](data/2026-12-24/tones.csv) |
@@ -19,7 +20,7 @@ Independent black-box tests by **0seconds** ([@oseconds](https://github.com/osec
 
 ## Evidence and scope
 
-The operator reanalyzed 18 original WAVs and 67 derived WAVs from one session. All 67 slices were rebuilt byte for byte from the original signals and edit list. Independent replication remains open. The records include WAV hashes and public-safe generation inputs. The WAVs and account-bound continuation files stay private. A fresh generation can test the procedure but cannot verify the original samples.
+The initial 2026-12-24 study reanalyzed 18 original WAVs and 67 derived WAVs from one session. All 67 slices were rebuilt byte for byte from the original signals and edit list. Independent replication remains open. The records include WAV hashes and public-safe generation inputs. The WAVs and account-bound continuation files stay private. A fresh generation can test the procedure but cannot verify the original samples.
 
 Use the run IDs to join [requests](data/2026-12-24/runs.json) to [measurements](data/2026-12-24/raw.csv). A parent ID means that the original generated continuation state was supplied to `extend_audio`. The model version, internal representation and sampler implementation were unknown. Check the available interface in your session before assuming support.
 
